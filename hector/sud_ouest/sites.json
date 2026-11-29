@@ -27758,5 +27758,40 @@
 "dept": "23",
 "site": "https://www.mairieviersat.fr/",
 "decouvert": true
+},
+"211603212": {
+"nom": "Saint-Georges",
+"type": "Commune",
+"dept": "16",
+"site": "https://www.saint-georges.fr/",
+"decouvert": true
+},
+"212318000": {
+"nom": "Saint-Amand",
+"type": "Commune",
+"dept": "23",
+"site": "https://www.saint-amand.fr/",
+"decouvert": true
+},
+"212404347": {
+"nom": "Saint-Just",
+"type": "Commune",
+"dept": "24",
+"site": "https://www.saint-just.fr/",
+"decouvert": true
+},
+"213200561": {
+"nom": "Blanquefort",
+"type": "Commune",
+"dept": "32",
+"site": "https://www.blanquefort.fr/",
+"decouvert": true
+},
+"214602666": {
+"nom": "Saint-Félix",
+"type": "Commune",
+"dept": "46",
+"site": "https://www.saint-felix.fr/",
+"decouvert": true
 }
 }

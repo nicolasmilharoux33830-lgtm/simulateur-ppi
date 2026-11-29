@@ -1,5 +1,5 @@
 {
-"genere": "2026-11-22",
+"genere": "2026-11-29",
 "lignes_lues": 16149,
 "collectivites": {
 "216503888": [
@@ -398,6 +398,66 @@
 "demarche": "Rénovation bâtiment"
 }
 ],
+"200087328": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 79585,
+"projet": "Agrandissement du pont de la RD6 sur la commune de Vic-en-Bigorre",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 24000,
+"projet": "Etude du fonctionnement de l'Adour et scénarios de gestion dans la zone du méandre de Galups à Bernède",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 2484,
+"projet": "Action 7-10b du PAPI d'intention du bassin versant de l'Adour amont : Étude de faisabilité et d’AVP pour des travaux de réduction de la vulnérabilité liées aux ",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 1904,
+"projet": "Action 7-10a du PAPI d'intention du bassin versant de l'Adour amont : Étude hydraulique du vallon du Salut à Bagnères-de-Bigorre",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 33333,
+"projet": "Action 7-8 du PAPI d'intention du bassin versant de l'Adour amont : Étude règlementaire en vue de la régularisation du système d’endiguement de Maubourguet-Lafi",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 22760,
+"projet": "Animation du PAPI PAPI d'intention du bassin versant de l'Adour amont - année 2024",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4468,
+"projet": "Action 7-5 du PAPI d'intention du bassin versant de l'Adour amont : Étude définissant l'incidence de l'ouvrage protégeant la cave de Saint-Mont",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"200095008": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 125742,
+"projet": "Réhabilitation, mise en accessibilité et rénovation énergétique de l'école de LAX - BARAQUEVILLE",
+"demarche": "Rénovation bâtiment"
+}
+],
 "214602245": [
 {
 "dispositif": "Fonds vert",
@@ -448,6 +508,50 @@
 "montant": 101291,
 "projet": "Rénovation énergétique des bâtiments de \"l'Ilot de l'Horloge\"\" de la commune de Duras\"",
 "demarche": "Rénovation bâtiment"
+}
+],
+"200042851": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 90000,
+"projet": "Protection des enjeux contre les inondations du Gave d’Héas à Gèdre",
+"demarche": "Montagne"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 24036,
+"projet": "Travaux d'entretien de la végétation pour garantir le niveau de protection du ssytème d'endiguement du gave de Cauterets sur les communes de Pierrefitte-Nestala",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 13000,
+"projet": "Animation PEP 2025",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 10050,
+"projet": "Action 2-2 du PEP : Mise en place de station de mesure pour surveiller les ouvrages de protection du PLVG",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 86000,
+"projet": "Travaux de réhabilitation du système d'endiguement du gave de Cauterets sur Pierrefitte-Nestalas et Soulom",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 13000,
+"projet": "Animation PEP 2024",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "214702326": [
@@ -656,6 +760,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"253100572": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 80029,
+"projet": "Soutien au tri à la source des biodéchets",
+"demarche": "Biodéchets"
+}
+],
 "211700588": [
 {
 "dispositif": "Fonds vert",
@@ -688,6 +801,22 @@
 "montant": 158000,
 "projet": "REHABILITATION ET RENOVATION ENERGETIQUE DU BATIMENT MAIRIE",
 "demarche": "Rénovation bâtiment"
+}
+],
+"258200658": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 113292,
+"projet": "Mise en place du tri à la source des biodéchets",
+"demarche": "Biodéchets"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 45907,
+"projet": "Gestion de proximité des biodéchets",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
 }
 ],
 "218102010": [
@@ -1121,6 +1250,15 @@
 "demarche": "Rénovation bâtiment"
 }
 ],
+"253102008": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 190010,
+"projet": "RENOVATION ENERGETIQUE DE L ECOLE DE ST PAUL SUR SAVE",
+"demarche": "Rénovation bâtiment"
+}
+],
 "211600127": [
 {
 "dispositif": "Fonds vert",
@@ -1484,6 +1622,71 @@
 "demarche": "Renaturation des villes et des villages"
 }
 ],
+"200009314": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 316000,
+"projet": "Restauration écologique et renaturation du site du Surgié sur le Célé à Figeac (46) - volet 1",
+"demarche": "Renaturation"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 309000,
+"projet": "Travaux de prolongement du système d'endiguement de Lafarrayrie pour la protection de Ceint d'Eau",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 233600,
+"projet": "Action de prévention des inondations par l’amélioration de la gestion des eaux de ruissellement et du pluvial à Salles-Courbatiès (12)",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 62240,
+"projet": "Travaux de renaturation de la confluence Riou mort/Riou viou au droit du Pont des 3 Eaux à Viviez (12)",
+"demarche": "Renaturation"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 27500,
+"projet": "Amélioration du fonctionnement des champs d’expansion des crues sur le Célé et ses affluents",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 25500,
+"projet": "Mesures de réductions de la vulnérabilité pour les biens publics en zone inondable sur les bassins du Célé et du Lot médian - deuxième phase",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 21400,
+"projet": "Etude de protection collective sur Bagnac-sur-Célé",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 216000,
+"projet": "Suppression du point noir hydraulique du Pont des 3 Eaux et restauration d'une zone d'expansion de crues sur le Riou mort à Viviez",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11683,
+"projet": "Etude complémentaire du système d'endiguement de Lafarrayrie",
+"demarche": "Ingénierie"
+}
+],
 "211702782": [
 {
 "dispositif": "Fonds vert",
@@ -1509,6 +1712,22 @@
 "montant": 2019,
 "projet": "Installation d'une citerne souple incendie",
 "demarche": "Incendies"
+}
+],
+"200088417": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 185472,
+"projet": "Rénovation énergétique des bâtiments de la future Maison du Parc naturel régional Médoc",
+"demarche": "Rénovation bâtiment"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 100050,
+"projet": "Financement d'un(e) chargé(e) de mission Mobilités",
+"demarche": "Ingénierie"
 }
 ],
 "216404350": [
@@ -1898,6 +2117,43 @@
 "montant": 20296,
 "projet": "Défense extérieure contre l'incendie : Roussillon, Le Bourg, Le Rail, Les Tuileries, Chez Papin",
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
+"254600877": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 4819,
+"projet": "Animation PAPI Lot 2025",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 3270,
+"projet": "Etude Diagnostic et proposition de restauration des fonctionnalités naturelles et hydrauliques d'une tête de bassin - ruisseau du Falvet",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 33444,
+"projet": "Etude Lot 2050 Adaptation au changement climatique du bassin-versant du Lot",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 32880,
+"projet": "Animation PAPI Lot 2024",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 20000,
+"projet": "Animation, suivi et coordination de la démarche d'adaptation au changement climatique du bassin-versant du Lot",
+"demarche": "Ingénierie"
 }
 ],
 "212304307": [
@@ -2378,6 +2634,22 @@
 "demarche": "Renaturation"
 }
 ],
+"200024743": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 38733,
+"projet": "Renaturation du ruisseau de Chamboret à Aixe sur Vienne",
+"demarche": "Renaturation"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5546,
+"projet": "Etude de du ruisseau de Chamboret à Aixe sur Vienne (87)",
+"demarche": "Renaturation des villes et des villages"
+}
+],
 "213304470": [
 {
 "dispositif": "Fonds vert",
@@ -2649,6 +2921,15 @@
 "montant": 55330,
 "projet": "Végétalisation de la cour de l'école maternelle de ChasseneuilduPoitou (86)",
 "demarche": "Renaturation des villes et des villages"
+}
+],
+"200032332": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 64800,
+"projet": "Etude hydraulique sur le bassin versant du gave d'Aspe en amont du pont d'Esquit",
+"demarche": "Montagne"
 }
 ],
 "216403535": [
@@ -3130,6 +3411,22 @@
 "demarche": "Rénovation bâtiment"
 }
 ],
+"200060697": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 23273,
+"projet": "Chargée de mission CRTE",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 40000,
+"projet": "Financement d'un poste de Chef de projet CRTE de la Vallée de l'Isle et du Ribéracois",
+"demarche": "Ingénierie"
+}
+],
 "210901690": [
 {
 "dispositif": "Fonds vert",
@@ -3241,6 +3538,15 @@
 "montant": 4258,
 "projet": "Revitalisation \"maison MAIGRE\"\"\"",
 "demarche": "Ingénierie"
+}
+],
+"200077097": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 30785,
+"projet": "Les démarches légales et réglementaires ont été engagées auprès du propriétaire du navire le sommant de procéder à la mise en œuvre des actions permettant de sa",
+"demarche": "Mer et Littoral"
 }
 ],
 "214703159": [
@@ -3445,6 +3751,29 @@
 "montant": 16407,
 "projet": "travaux de réimperméabilisation de la cour de l'école",
 "demarche": "Renaturation"
+}
+],
+"251201349": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 163000,
+"projet": "",
+"demarche": "PCAET"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 104954,
+"projet": "Proposition de gestion des OLD : recrutement d’un technicien et animateur sur 5 Communautés de Communes du sud Aveyron",
+"demarche": "Incendies"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 30000,
+"projet": "Financement du chargé de mission transition écologique et économie circulaire au sein du PNRGC ",
+"demarche": "Ingénierie"
 }
 ],
 "212405369": [
@@ -4200,6 +4529,15 @@
 "demarche": "Maires batisseurs"
 }
 ],
+"243100906": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 8310,
+"projet": "AMELIORATION THERMIQUE DE LA PARTIE NEUVE DE L'ECOLE ELEMENTAIRE",
+"demarche": "Rénovation bâtiment"
+}
+],
 "211602537": [
 {
 "dispositif": "Fonds vert",
@@ -4335,6 +4673,15 @@
 "montant": 3522,
 "projet": "Défense incendie- Hameaux d'Aunac et Faup",
 "demarche": "Incendies"
+}
+],
+"200081735": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 470706,
+"projet": "Déploiement de 2 corridors de Covoiturage Express sur les autoroutes A10-A62",
+"demarche": "Covoiturage"
 }
 ],
 "248100497": [
@@ -4582,6 +4929,45 @@
 "demarche": "Ingénierie"
 }
 ],
+"200073328": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 73000,
+"projet": "étude de restauration de la continuité écologique de moulins et de seuils et études hydrauliques pour remise en fond de talweg des 3 ruisseaux",
+"demarche": "Inondations"
+}
+],
+"200078392": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 23934,
+"projet": "Programme de restauration, d’entretien et de valorisation écologique de l’Auzoue sur la commune de Fourcès",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 11714,
+"projet": "Tranche 2 de l'Opération d'évacuation des sédiments dans le Programme de restauration, d’entretien et de valorisation écologique de l’Auzoue sur la commune de F",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 5836,
+"projet": "Etude préalable n°2 à l'aménagements du bassin versant du Bidot sur la commune de Mouchan",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 5107,
+"projet": "Etude Préalable du bassin versant du Bidot sur la commune de Mouchan",
+"demarche": "Inondations"
+}
+],
 "211601380": [
 {
 "dispositif": "Fonds vert",
@@ -4821,6 +5207,22 @@
 "demarche": "Maires batisseurs"
 }
 ],
+"200082329": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 113817,
+"projet": "Renaturation écologique de la Dive de Morthemer ",
+"demarche": "Renaturation"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 91961,
+"projet": "Études phase projet et maîtrise d'œuvre pour la restauration de la continuité écologique de la Dive\n  de Morthemer à Valdivienne 86",
+"demarche": "Renaturation des villes et des villages"
+}
+],
 "214002032": [
 {
 "dispositif": "Fonds vert",
@@ -4828,6 +5230,15 @@
 "montant": 20000,
 "projet": "Sécurisation et aménagement de l'entrée et des abords de l'école communale \"Vincent Moulia\"\"\"",
 "demarche": "Friche – recyclage foncier"
+}
+],
+"200100998": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 162000,
+"projet": "Soutien au lancement d'une offre complète de transport à la demande et de transport d’utilité sociale",
+"demarche": "Mobilité Rurales"
 }
 ],
 "213303936": [
@@ -5155,6 +5566,22 @@
 "montant": 12118,
 "projet": "Etude de faisabilité pour la reconversion de bâtiments communaux",
 "demarche": "Ingénierie"
+}
+],
+"200060531": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 27720,
+"projet": "Acquisition d'une motopompe nécessaire au fonctionnement du système d'endiguement de la commune de Condom sur la Baïse",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 11752,
+"projet": "Mise en place du dispositif de batardeau dans le système d'endiguement de l'Isle de Noé ainsi que des équiements de suivi des débits de crues",
+"demarche": "Inondations"
 }
 ],
 "211601661": [
@@ -5641,6 +6068,15 @@
 "demarche": "Renaturation des villes et des villages"
 }
 ],
+"200086056": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 14000,
+"projet": "Travaux de réhabilitation destinés à conforter le niveau de protection du système d’endiguement du Sablot à PEYREHORADE",
+"demarche": "Inondations"
+}
+],
 "200034031": [
 {
 "dispositif": "Fonds vert",
@@ -5941,6 +6377,15 @@
 "demarche": "PCAET"
 }
 ],
+"200027134": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 129280,
+"projet": "",
+"demarche": "PCAET"
+}
+],
 "200034726": [
 {
 "dispositif": "Fonds vert",
@@ -6043,6 +6488,15 @@
 "montant": 10284,
 "projet": "Installation d'une réserve d'eau pour la lutte contre l'incendie",
 "demarche": "Incendies"
+}
+],
+"252300173": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 343305,
+"projet": "Réalisation du Pôle professionnel de la Cité internationale de la tapisserie",
+"demarche": "Friche – recyclage foncier"
 }
 ],
 "211701289": [
@@ -6256,6 +6710,15 @@
 "demarche": "Développement des mobilités durables en zones rurales"
 }
 ],
+"200090058": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 65000,
+"projet": "Animation d'une année supplémentaire de la démarche PEP PAPI. ",
+"demarche": "Inondations"
+}
+],
 "200034064": [
 {
 "dispositif": "Fonds vert",
@@ -6263,6 +6726,29 @@
 "montant": 7920,
 "projet": "",
 "demarche": "PCAET"
+}
+],
+"200094142": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 8406,
+"projet": "Dépose ouvrage hydraulique des mizottes des laisses",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 8980,
+"projet": "Travaux rechargement digue ouest - Assistance aux contrats de travaux",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4188,
+"projet": "Etude de consolidation et pérennisation ouvrage hydraulique",
+"demarche": "Ingénierie"
 }
 ],
 "211703889": [
@@ -6281,6 +6767,22 @@
 "montant": 17442,
 "projet": "Complément DECI - Hameau de Peyruc",
 "demarche": "Incendies"
+}
+],
+"251200861": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 30000,
+"projet": "Déploiement et assistance sur l’utilisation d’une application de gestion des OLD pour ses collectivités adhérentes impactées par l’Arrêté n° 12-2021-01-07-005 d",
+"demarche": "Incendies"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 30000,
+"projet": "Accompagnement et assistance sur la gestion de l’obligation légale de débroussaillement ",
+"demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
 "211600572": [
@@ -6335,6 +6837,15 @@
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
+"251600060": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 503967,
+"projet": "Relamping (remplacement de sources à décharge par des sources à leds) et changement de lanternes par des leds - programme 2024",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "211603824": [
 {
 "dispositif": "Fonds vert",
@@ -6342,6 +6853,22 @@
 "montant": 42500,
 "projet": "Mise en sécurité d’un bien patrimonial en vue de la création de logements sociaux",
 "demarche": "Recyclage foncier"
+}
+],
+"251602660": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 350000,
+"projet": "Lieu de partage dédié à la prévention des déchets ",
+"demarche": "Recyclage foncier"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 36700,
+"projet": "Prévention des risques d’incendies de forêt et de végétation - Obligation légale de débroussaillement",
+"demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
 "211604186": [
@@ -6398,6 +6925,15 @@
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
+"251602769": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 56400,
+"projet": "Ingénierie pour le déploiement prévention et animation du Plan d'Action de Défense Contre les Incendies / Desserte dans les forêts du Sud Charente",
+"demarche": "Ingénierie"
+}
+],
 "211600895": [
 {
 "dispositif": "Fonds vert",
@@ -6449,6 +6985,15 @@
 "annee": 2024,
 "montant": 16027,
 "projet": "Maison du Village - Pose et installation pompe à chaleur ",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"200001147": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 12221,
+"projet": "Lutte contre la chaleur",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -6578,6 +7123,15 @@
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
+"251702197": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 256555,
+"projet": "Remplacement des lampes à décharge existantes par des lampes LED moins energivores",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "211703012": [
 {
 "dispositif": "Fonds vert",
@@ -6664,6 +7218,24 @@
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
+"200077089": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 1624,
+"projet": "Vérification de la structure du bâti du moulin et des ouvrages, avant la révision des ouvrages. ",
+"demarche": "Ingénierie"
+}
+],
+"251710315": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5798,
+"projet": "Ouvrage écrêteur de crue sur la commune de la Chapelle-des-Pots suite aux multiples inondations ces dernières années",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
 "211702402": [
 {
 "dispositif": "Fonds vert",
@@ -6716,6 +7288,15 @@
 "demarche": "Renaturation des villes et des villages"
 }
 ],
+"200013258": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 1942,
+"projet": "Etude pour la désimperméabilisation et la des cours du groupe\n  scolaire Joseph DEPLANNE au Thou (17)",
+"demarche": "Renaturation des villes et des villages"
+}
+],
 "211702741": [
 {
 "dispositif": "Fonds vert",
@@ -6747,6 +7328,15 @@
 "annee": 2024,
 "montant": 161265,
 "projet": "Rénovation de la salle des fêtes",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"251710216": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 167361,
+"projet": "Aménagement d’une salle multifonction dans l’ancien bâtiment de la Manutention dans l’Ile d’Aix (43 rue Marengo – 17123 Ile d’Aix)",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -6810,6 +7400,15 @@
 "annee": 2024,
 "montant": 97750,
 "projet": "Aménagement d'une chaufferie collective alimentée aux granulés bois et création d'un réseau de chaleur desservant plusieurs bâtiments communaux",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"200015865": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 2842,
+"projet": "Equipement des classes en stores aux écoles maternelle et élémentaire",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -7603,6 +8202,15 @@
 "annee": 2024,
 "montant": 208094,
 "projet": "Rénovation énergétique de la Maison des Associations",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"200103109": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 27827,
+"projet": "Rénovation énergétique du bâtiment administratif du SIAEP de la Rozeille",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -9099,6 +9707,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"252402078": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 323775,
+"projet": "Rénovation énergétique et mise aux normes du groupe scolaire et du restaurant scolaire de Monpazier (2ème phase)",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "212401657": [
 {
 "dispositif": "Fonds vert",
@@ -9683,6 +10300,15 @@
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
+"200075992": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 514407,
+"projet": "Dépollution et Renaturation du site de CODIMER",
+"demarche": "Recyclage foncier"
+}
+],
 "213305550": [
 {
 "dispositif": "Fonds vert",
@@ -9733,6 +10359,63 @@
 "montant": 7800,
 "projet": "Etablissement du budget vert et de la stratégie de financement de la transition écologique",
 "demarche": "Ingénierie"
+}
+],
+"200097772": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 120000,
+"projet": "Réalisation des études complémentaire pour la déclaration du système d'endiguement de Bacalan, commune de Blaye",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"253102297": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 15254,
+"projet": "PEP PAPI Garonne girondine",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 1499,
+"projet": "PEP (études préalables) PAPI Garonne girondine",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 1390,
+"projet": "PEP (études préalables) PAPI Garonne girondine",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"253306435": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24980,
+"projet": "Réhabilitation en urgence du système d'endiguement de la Réserve Ornithologique du Teich (ROT) suite à la tempête Karlotta",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"253306310": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 9033,
+"projet": "Etude sur l'impact du changement climatique et ses effets sur les phénomènes d'inondation",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7500,
+"projet": "Animation 2024 PAPI Estuaire de la Gironde",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "213301823": [
@@ -9972,6 +10655,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"253300750": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 38219,
+"projet": "Rénovation thermique de l'École de Ste-Foy-la-Longue",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "213305022": [
 {
 "dispositif": "Fonds vert",
@@ -10125,6 +10817,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"254003239": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 23302,
+"projet": "Etude Généralisation de la gestion de proximité des sur le\n  territoire du SEDHL (40)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
 "214000366": [
 {
 "dispositif": "Fonds vert",
@@ -10139,6 +10840,15 @@
 "montant": 25750,
 "projet": "REFECTION THERMIQUE DU CENTRE DE LOISIRS",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"254001399": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 278400,
+"projet": "Renovation du parc départemental d'éclairage public- action sur les luminaires de fortes puissances",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
 "214002834": [
@@ -10157,6 +10867,22 @@
 "montant": 6500,
 "projet": "Renaturation de la friche militaire",
 "demarche": "Recyclage foncier"
+}
+],
+"254002264": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 167000,
+"projet": "Confortement du système d'endiguement du quartier de Venise à Hagetmau (40)",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 91754,
+"projet": " Amélioration de la performance du système d'endiguement du quartier du Sablot à Peyrehorade (40), soumis au risque inondation. ",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "200068708": [
@@ -10504,6 +11230,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"254702582": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 311840,
+"projet": "Valorizon Animation, formation, études 47",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
 "214701591": [
 {
 "dispositif": "Fonds vert",
@@ -10779,6 +11514,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"256404641": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 596324,
+"projet": "Généralisation de la gestion de proximité et de la\n  collecte des biodéchets sur le territoire de Bil Ta Garbi ",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
 "246400337": [
 {
 "dispositif": "Fonds vert",
@@ -10786,6 +11530,38 @@
 "montant": 6000,
 "projet": "ÉTUDE DE FAISABILITÉ DU POLE D’INFORMATION ET DE RABATTEMENT ET DE CO-VOITURAGE D’ISESTE – PORTE D’ENTRÉE NORD DE LA VALLÉE",
 "demarche": "Développement du covoiturage"
+}
+],
+"256401605": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 100000,
+"projet": "Campagne d'incitation financière au covoiturage sur le territoire du Syndicat des Mobilités Pays Basque - Adour",
+"demarche": "Développement du covoiturage"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 80000,
+"projet": "Etude mobilité entrée Est de Bayonne",
+"demarche": "Accompagnement du déploiement des zones à faibles émissions mobilité (ZFE)"
+}
+],
+"256402041": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 300009,
+"projet": "Programme départemental de rénovation de l'éclairage public TE64 - tranche 2 - année 2024",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 163099,
+"projet": " Remplacement des luminaires ayant un rôle prépondérant dans l'augmentation du halo lumineux, générant une pollution lumineuse et n'ayant que peu d'efficacité e",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
 "216405431": [
@@ -10804,6 +11580,22 @@
 "montant": 30033,
 "projet": "Schéma de Défense Extérieure contre l'Incendie tranche 2 2024",
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
+"200030641": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 82590,
+"projet": "Création d'une zone d’expansion des crues en rive gauche du Luzoué",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 23990,
+"projet": "Travaux réparation digue d'Abidos",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "200067288": [
@@ -11291,6 +12083,24 @@
 "montant": 445791,
 "projet": "Rénovation de la salle multi activités et de la Maison pour Tous",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"200024883": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 400000,
+"projet": "Nouveau système de vélos en libre-service",
+"demarche": "Accompagnement du déploiement des zones à faibles émissions mobilité (ZFE)"
+}
+],
+"257902353": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 338950,
+"projet": "Généralisation de la gestion de proximité et collecte des sur\n  les territoires du SMC, de la CC Parthenay Gâtine et de la CC Val de Gâtine\n  (79)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
 }
 ],
 "217900224": [
@@ -12140,6 +12950,24 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"240900399": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 43321,
+"projet": "Acquisition d'un broyeur de branches ergonomique équipé d'un bras articulé pour le service de gestion de proximité des déchets verts en kiosques à broyats dans ",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"250900180": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 330000,
+"projet": "Rénovation du parc d'éclairage public sur 27 communes",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "210900841": [
 {
 "dispositif": "Fonds vert",
@@ -12287,6 +13115,24 @@
 "demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
+"200069219": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 25800,
+"projet": "Mise en transparence de la digue de Pamiers",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"253103196": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 32000,
+"projet": "Réduction de vulnérabilité aux inondations de la salle des fêtes de Lézat-sur-Lèze",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
 "210903134": [
 {
 "dispositif": "Fonds vert",
@@ -12429,6 +13275,15 @@
 "montant": 30500,
 "projet": "Travaux de rénovation énergétique sur la Mairie et la Salle des fêtes",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"251201588": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 13750,
+"projet": "Déploiement de la collecte séparée des déchets en Aveyron (12)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
 }
 ],
 "211202650": [
@@ -13007,6 +13862,15 @@
 "montant": 54324,
 "projet": "MISE EN CONFORMITE ZONES EXPOSEES AU DANGER DE FEU DE FORET ET DE VEGETATION",
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
+"200048692": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 30000,
+"projet": "Animation 2024-2027 du Contrat de progrès territorial Aubrac pour la préservation des zones humides",
+"demarche": "Ingénierie"
 }
 ],
 "200067163": [
@@ -13631,6 +14495,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"200075943": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11396,
+"projet": "Pose de stores extérieurs sur les fenêtres du regroupement scolaire afin d'atténuer les effets de la chaleur dans l'école",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "213102205": [
 {
 "dispositif": "Fonds vert",
@@ -13784,6 +14657,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"200003283": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 52000,
+"projet": "Installation et fourniture de pompes à chaleur air/air y compris la maîtrise d'oeuvre sur l'école élémentaire.",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "213105174": [
 {
 "dispositif": "Fonds vert",
@@ -13872,6 +14754,43 @@
 "montant": 180000,
 "projet": "Extension de la garderie scolaire, rénovation énergétique et ravalement des façades de l'école",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"253200075": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 119800,
+"projet": "Rénovation éclairage public sur Pays d'Auch - PHASE 5",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 95900,
+"projet": "Rénovation éclairage public sur Pays d'Armagnac - PHASE 5",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 29020,
+"projet": "Rénovation éclairage public sur Pays Portes de Gascogne - PHASE 5",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 28300,
+"projet": "Rénovation éclairage public sur Pays Val d'Adour - PHASE 5",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 6020,
+"projet": "Rénovation éclairage public sur PAYS ADOUR CHALOSSE TURSAN - PHASE 5",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
 "213202534": [
@@ -14098,6 +15017,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"243200169": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 81683,
+"projet": "Travaux d'aménagement de l'ancienne Mairie en logement communal sur la commune de Castex",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "243200599": [
 {
 "dispositif": "Fonds vert",
@@ -14140,6 +15068,15 @@
 "annee": 2024,
 "montant": 2100,
 "projet": "Rénovation de l'éclairage public par modernisation (économie d'énergie)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
+"200090223": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 135879,
+"projet": "Vers une sobriété énergétique à nouveau renforcée des communes lotoises ",
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
@@ -14391,6 +15328,24 @@
 "montant": 109776,
 "projet": "Rénovation énergétique du Pöle culturel de Gramat",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"256500869": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 90000,
+"projet": " Financement d'un poste de chargé de mission compostage de proximité sur une période au total de 36 mois",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"256500919": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 100000,
+"projet": "Opération Tète en Led 2-1 - Remplacement des têtes de luminaires routiers par des appareils à LED Programmables",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
 "216500405": [
@@ -14730,6 +15685,24 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"200075711": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 169731,
+"projet": "Extension du tri à la source des biodéchets par le compostage\n  partagé et la collecte sélective en habitat collectif et centres-villes -\n  SMICTOM de Lavaur (8",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"258102169": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 83300,
+"projet": "Mise en place d'un système de tri des sacs spécifiques aux\n  TRIFYL (81, 31 et 34)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
 "218100154": [
 {
 "dispositif": "Fonds vert",
@@ -14963,6 +15936,15 @@
 "demarche": "Renaturation des villes et des villages"
 }
 ],
+"200085215": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 87342,
+"projet": "RENOVATION D'UN LOGEMENT EN SERVICE TECHNIQUE",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "200066561": [
 {
 "dispositif": "Fonds vert",
@@ -15032,6 +16014,15 @@
 "annee": 2024,
 "montant": 181039,
 "projet": "Aménagement en bar/restaurant du RDC de la maison Rossignol",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"258102193": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11873,
+"projet": "Actions 2024 du projet de Renaturation des espaces extérieurs – Confort Thermique d’Eté – Maîtrise des Dépenses d’Energie",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -15141,6 +16132,199 @@
 "montant": 25471,
 "projet": "Rénovation énergétique du bâtiment de la mairie",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"258201367": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 151277,
+"projet": " Mise en œuvre de la\n  gestion de proximité des biodéchets pour le déploiement du tri à la source\n  des biodéchets_Syndicat mixte départemental des déchets (82)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"258200575": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 31336,
+"projet": "Rénovation globale du Parc d'Eclairage Public - Commune de ST-ETIENNE-DE-TULMONT",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 25862,
+"projet": "parc complet en éclairage LED commune d'ALBIAS",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 23718,
+"projet": "Remplacement lanternes commune de  SEPTFONDS",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 20000,
+"projet": "remplacement lanternes centre bourg commune de BESSENS",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 17204,
+"projet": "Rénovation globale du Parc d'Eclairage Public - Commune de MONTEILS",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 13371,
+"projet": "Rénovation globale du Parc d'Eclairage Public - Commune de SAINT-PROJET",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11334,
+"projet": "Rénovation globale 2024  commune de  ESPALAIS",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 10863,
+"projet": "Remplacement lanternes Cité Galineste - Commune de CORBARIEU ",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 10774,
+"projet": "renouvellement encastrés sol place de la Résistance commune de MONTPEZAT DE QUERCY",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 10480,
+"projet": "Remplacement lanternes bourg (1ère tranche) - Commune de DIEUPENTALE",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 9034,
+"projet": "remplacement lanternes commune de POMMEVIC",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 8073,
+"projet": "Rénovation complète Parc EP 2024 commune de  CASTELSAGRAT",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7498,
+"projet": "remplacement lanternes BOURG commune de BRUNIQUEL",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 6006,
+"projet": "commune de LAFITTE renouvellement lanternes éclairage public lié à travaux sécurisation réseau électrique ",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5613,
+"projet": "Rénovation Traversée Bourg Route D21 CORBARIEU",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5365,
+"projet": "remplacement lanternes centre bourg commune de BOULOC EN QUERCY",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5038,
+"projet": "Remplacement lanternes 2024 - Commune de VAREN",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4686,
+"projet": "Remplacement lanternes commune de  ST ANTONIN NOBLE VAL (rue Droite)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4669,
+"projet": "Remplacement lanternes commune de PARISOT",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4433,
+"projet": "remplacement lanternes commune de PUYLAGARDE",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4209,
+"projet": "remplacement lanternes commune de VAZERAC",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 3707,
+"projet": "renouvellement lanternes éclairage public commune de DURFORT LACAPELETTE",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 3539,
+"projet": "Remplacement de lanternes - Commune de LOZE",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 3247,
+"projet": "remplacement lanternes commune de  SAINT LOUP",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 2417,
+"projet": "remplacement lanternes commune de VALEILLES",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 1555,
+"projet": "remplacement lanternes commune de MEAUZAC",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
 "218201861": [

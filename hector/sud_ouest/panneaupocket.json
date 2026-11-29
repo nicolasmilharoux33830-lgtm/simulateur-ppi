@@ -845,6 +845,12 @@
 "url": "https://app.panneaupocket.com/ville/1434743322-seix-09140",
 "dept": "09"
 },
+"210902904": {
+"nom": "Sentein",
+"cp": "09800",
+"url": "https://app.panneaupocket.com/ville/1714933513-sentein-09800",
+"dept": "09"
+},
 "210902938": {
 "nom": "Serres-sur-Arget",
 "cp": "09000",
@@ -5717,6 +5723,12 @@
 "url": "https://app.panneaupocket.com/ville/801878311-douville-24140",
 "dept": "24"
 },
+"212401582": {
+"nom": "Dussac",
+"cp": "24270",
+"url": "https://app.panneaupocket.com/ville/279434130-dussac-24270",
+"dept": "24"
+},
 "212401590": {
 "nom": "Echourgnac",
 "cp": "24410",
@@ -8093,6 +8105,12 @@
 "url": "https://app.panneaupocket.com/ville/780500490-montpitol-31380",
 "dept": "31"
 },
+"213103906": {
+"nom": "Montréjeau",
+"cp": "31210",
+"url": "https://app.panneaupocket.com/ville/1906311362-montrejeau-31210",
+"dept": "31"
+},
 "213103914": {
 "nom": "Montsaunès",
 "cp": "31260",
@@ -8325,6 +8343,12 @@
 "nom": "Saint-Lys",
 "cp": "31470",
 "url": "https://app.panneaupocket.com/ville/1901272604-saint-lys-31470",
+"dept": "31"
+},
+"213105000": {
+"nom": "Saint-Mamet",
+"cp": "31110",
+"url": "https://app.panneaupocket.com/ville/883979521-saint-mamet-31110",
 "dept": "31"
 },
 "213105018": {
@@ -12821,6 +12845,12 @@
 "url": "https://app.panneaupocket.com/ville/1157917314-labatut-figuieres-64460",
 "dept": "64"
 },
+"216403071": {
+"nom": "Lalongue",
+"cp": "64350",
+"url": "https://app.panneaupocket.com/ville/1091589247-lalongue-64350",
+"dept": "64"
+},
 "216403089": {
 "nom": "Lalonquette",
 "cp": "64450",
@@ -13701,6 +13731,12 @@
 "nom": "Guchen",
 "cp": "65240",
 "url": "https://app.panneaupocket.com/ville/701019686-guchen-65240",
+"dept": "65"
+},
+"216502138": {
+"nom": "Guizerix",
+"cp": "65230",
+"url": "https://app.panneaupocket.com/ville/710400699-guizerix-65230",
 "dept": "65"
 },
 "216502146": {
@@ -15071,6 +15107,12 @@
 "url": "https://app.panneaupocket.com/ville/297566051-le-sequestre-81990",
 "dept": "81"
 },
+"218103133": {
+"nom": "Le Verdier",
+"cp": "81140",
+"url": "https://app.panneaupocket.com/ville/2026913971-le-verdier-81140",
+"dept": "81"
+},
 "218101467": {
 "nom": "Livers-Cazelles",
 "cp": "81170",
@@ -15299,10 +15341,22 @@
 "url": "https://app.panneaupocket.com/ville/1877845315-saussenac-81350",
 "dept": "81"
 },
+"218102838": {
+"nom": "Sénouillac",
+"cp": "81600",
+"url": "https://app.panneaupocket.com/ville/310397912-senouillac-81600",
+"dept": "81"
+},
 "218102853": {
 "nom": "Sérénac",
 "cp": "81350",
 "url": "https://app.panneaupocket.com/ville/37747084-serenac-81350",
+"dept": "81"
+},
+"218102911": {
+"nom": "Taix",
+"cp": "81130",
+"url": "https://app.panneaupocket.com/ville/1471153617-taix-81130",
 "dept": "81"
 },
 "218102929": {
@@ -16377,6 +16431,12 @@
 "nom": "La Croix-sur-Gartempe",
 "cp": "87210",
 "url": "https://app.panneaupocket.com/ville/1495139830-la-croix-sur-gartempe-87210",
+"dept": "87"
+},
+"218707008": {
+"nom": "La Geneytouse",
+"cp": "87400",
+"url": "https://app.panneaupocket.com/ville/171996684-la-geneytouse-87400",
 "dept": "87"
 },
 "218707909": {
