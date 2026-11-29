@@ -53,6 +53,12 @@
 "url": "https://app.panneaupocket.com/ville/325695226-auberville-14640",
 "dept": "14"
 },
+"211400254": {
+"nom": "Aubigny",
+"cp": "14700",
+"url": "https://app.panneaupocket.com/ville/448815012-aubigny-14700",
+"dept": "14"
+},
 "211400262": {
 "nom": "Audrieu",
 "cp": "14250",
@@ -819,6 +825,12 @@
 "nom": "Le Mesnil-au-Grain",
 "cp": "14260",
 "url": "https://app.panneaupocket.com/ville/463674409-le-mesnil-au-grain-14260",
+"dept": "14"
+},
+"211404199": {
+"nom": "Le Mesnil-Eudes",
+"cp": "14100",
+"url": "https://app.panneaupocket.com/ville/1660965744-le-mesnil-eudes-14100",
 "dept": "14"
 },
 "211404215": {
@@ -2133,6 +2145,12 @@
 "nom": "Pigny",
 "cp": "18110",
 "url": "https://app.panneaupocket.com/ville/1682716991-pigny-18110",
+"dept": "18"
+},
+"211801808": {
+"nom": "Plaimpied-Givaudins",
+"cp": "18340",
+"url": "https://app.panneaupocket.com/ville/1314946086-plaimpied-givaudins-18340",
 "dept": "18"
 },
 "211801816": {
@@ -9935,6 +9953,12 @@
 "url": "https://app.panneaupocket.com/ville/45072918-couffy-41110",
 "dept": "41"
 },
+"214100653": {
+"nom": "Coulommiers-la-Tour",
+"cp": "41100",
+"url": "https://app.panneaupocket.com/ville/1888505063-coulommiers-la-tour-41100",
+"dept": "41"
+},
 "214100679": {
 "nom": "Cour-Cheverny",
 "cp": "41700",
@@ -10755,6 +10779,12 @@
 "nom": "Saint-Vincent-des-Landes",
 "cp": "44590",
 "url": "https://app.panneaupocket.com/ville/543292225-saint-vincent-des-landes-44590",
+"dept": "44"
+},
+"214401895": {
+"nom": "Sainte-Reine-De-Bretagne",
+"cp": "44160",
+"url": "https://app.panneaupocket.com/ville/2129668205-sainte-reine-de-bretagne-44160",
 "dept": "44"
 },
 "214401978": {
@@ -11631,6 +11661,12 @@
 "nom": "Marcilly-en-Villette",
 "cp": "45240",
 "url": "https://app.panneaupocket.com/ville/1201631916-marcilly-en-villette-45240",
+"dept": "45"
+},
+"214501959": {
+"nom": "Mareau-Aux-Bois",
+"cp": "45300",
+"url": "https://app.panneaupocket.com/ville/1022379725-mareau-aux-bois-45300",
 "dept": "45"
 },
 "214501967": {
@@ -12597,12 +12633,6 @@
 "nom": "Hudimesnil",
 "cp": "50510",
 "url": "https://app.panneaupocket.com/ville/453944034-hudimesnil-50510",
-"dept": "50"
-},
-"215002569": {
-"nom": "Isigny-Le-Buat",
-"cp": "50540",
-"url": "https://app.panneaupocket.com/ville/1485270712-isigny-le-buat-50540",
 "dept": "50"
 },
 "215002585": {
@@ -14037,6 +14067,12 @@
 "nom": "Montmerrei",
 "cp": "61570",
 "url": "https://app.panneaupocket.com/ville/621529227-montmerrei-61570",
+"dept": "61"
+},
+"216102939": {
+"nom": "Mortagne-Au-Perche",
+"cp": "61400",
+"url": "https://app.panneaupocket.com/ville/328212407-mortagne-au-perche-61400",
 "dept": "61"
 },
 "200082923": {

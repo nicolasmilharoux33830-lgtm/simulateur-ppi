@@ -1,6 +1,6 @@
 {
-"genere": "2026-11-22",
-"lignes_lues": 17221,
+"genere": "2026-11-29",
+"lignes_lues": 17246,
 "collectivites": {
 "214902942": [
 {
@@ -1718,6 +1718,22 @@
 "demarche": "Renaturation"
 }
 ],
+"252901087": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 72000,
+"projet": "Animation d'un réseau d'acteurs et partenaires et coordination de la mise en œuvre du 1er volet du plan d'actions et la structuration du second volet du program",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 116000,
+"projet": "Rénovation de la vidange et modernisation du système de commande du Drennec",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
 "214400012": [
 {
 "dispositif": "Fonds vert",
@@ -1732,6 +1748,64 @@
 "montant": 12945,
 "projet": "Installation et aménagement de 2 citernes souples d'incendie",
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
+"200085108": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 37066,
+"projet": "Développement d’un service de location longue durée de vélos rallongés (Longtail)",
+"demarche": "ZFE"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 33876,
+"projet": "Achat de 50 VAE pour le service de LLD VELOCITI",
+"demarche": "ZFE"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 13428,
+"projet": "Accompagnement des employeurs dans leur diagnostic mobilité et leur Plan de Mobilité",
+"demarche": "ZFE"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 127202,
+"projet": "incitations financières à la pratique du covoiturage sur le territoire du Syndicat des Mobilités de Touraine",
+"demarche": "Développement du covoiturage"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 33741,
+"projet": "Achat de vélo à assistance electrique",
+"demarche": "Accompagnement du déploiement des zones à faibles émissions mobilité (ZFE)"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 14131,
+"projet": "Equiper le service Velociti, service de location de vélos longue durée, d’un logiciel de gestion de service.  ",
+"demarche": "Accompagnement du déploiement des zones à faibles émissions mobilité (ZFE)"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 13308,
+"projet": "l’accompagnement du Cerema au bénéfice du SMT, lauréat de l’appel à partenariat « S’organiser pour massifier la pratique du covoiturage »",
+"demarche": "Développement du covoiturage"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 600,
+"projet": "Campagne de communication visant le changement de comportement sur les transports",
+"demarche": "Accompagnement du déploiement des zones à faibles émissions mobilité (ZFE)"
 }
 ],
 "212902597": [
@@ -1837,6 +1911,16 @@
 }
 ],
 "215302472": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-24",
+"montant": 200933,
+"verse": 34868,
+"reste": 166065,
+"projet": "rénovation, restructuration et extension de l'école primaire Jules FERRY à Saint-Pierre-La-Cour"
+},
 {
 "dispositif": "Fonds vert",
 "annee": 2025,
@@ -2299,6 +2383,16 @@
 ],
 "214401192": [
 {
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-23",
+"montant": 46145,
+"verse": 46145,
+"reste": 0,
+"projet": "la construction de cellules commerciales et d'une halle à Paulx"
+},
+{
 "dispositif": "Fonds vert",
 "annee": 2025,
 "montant": 100000,
@@ -2488,6 +2582,22 @@
 "montant": 22303,
 "projet": "Rénovation de la mairie de Saint-Augustin-des-Bois",
 "demarche": "Rénovation bâtiment"
+}
+],
+"254102023": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 86893,
+"projet": "Mise en place d'une géothermie par sondes et travaux d'isolation sur les sites administratif et technique de ValDem",
+"demarche": "Rénovation bâtiment"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 97695,
+"projet": "Investissement pour compostage collectif + chargé de mission sur\n  une période de 36 mois",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
 }
 ],
 "212700280": [
@@ -4092,6 +4202,29 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"200002962": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 164800,
+"projet": "Réhabilitation du Centre Régional Jeunesse et Sports de la Base de Loisirs de Léry-Poses",
+"demarche": "Rénovation bâtiment"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 16970,
+"projet": "Assistance technique pour l'amélioration énergétique de 2 batiments (hébergement collectif et salle omnisports)",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 9215,
+"projet": "Réhabilitation energétique du batiment du golf de Léry-Poses",
+"demarche": "Ingénierie"
+}
+],
 "213600364": [
 {
 "dispositif": "Fonds vert",
@@ -4124,6 +4257,15 @@
 "montant": 137284,
 "projet": "Itinéraires cyclables T2",
 "demarche": "Mobilité Rurales"
+}
+],
+"263500696": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 17400,
+"projet": "RENOVATION THERMIQUE ET ENERGETIQUE MAISON DU CCAS",
+"demarche": "Rénovation bâtiment"
 }
 ],
 "215005521": [
@@ -4683,6 +4825,50 @@
 "montant": 40000,
 "projet": "Rénovation thermique de bâtiments communaux (salle polyvalente, salle foyer et logements locatifs communaux)",
 "demarche": "Rénovation bâtiment"
+}
+],
+"254401243": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 90660,
+"projet": "Renforcement de la réduction de la vulnérabilité des biens inondables sur le bassin versant de la Vilaine",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 33705,
+"projet": "Etude globale GEMA-PI  et définition d’un programme de prévention des inondations basé sur des solutions fondées sur la nature sur la commune d'Issé",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 37500,
+"projet": "Travaux de confortement sur les déversoirs des deux ouvrages de ralentissement des crues du Rollard à Châteaubriant (action 6-11)",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 26000,
+"projet": "Equipe d'animation du PAPI Vilaine",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 20833,
+"projet": "Etude de ruissellement approfondie sur les territoires de la Communauté de Communes de Nozay et de Pays de Blain Communauté",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 12500,
+"projet": "Etude de ruissellement approfondie sur le territoire De Vitré Communauté",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "213700727": [
@@ -5329,10 +5515,10 @@
 "dispositif": "Région Pays de la Loire",
 "aide": "Contrat Pays de la Loire 2026",
 "annee": 2026,
-"date": "2026-06-24",
+"date": "2026-11-25",
 "montant": 283645,
-"verse": 96450,
-"reste": 187195,
+"verse": 203258,
+"reste": 80387,
 "projet": "rénovation énergétique de la salle polyvalente"
 },
 {
@@ -5369,6 +5555,15 @@
 "montant": 115000,
 "projet": "Programmation de 3 opérations pour un total de 46 logements sociaux",
 "demarche": "Maires batisseurs"
+}
+],
+"252802772": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 90000,
+"projet": "Renaturation de la cour d'école de Berchères sur Vesgre",
+"demarche": "Renaturation"
 }
 ],
 "213702590": [
@@ -5599,6 +5794,15 @@
 "montant": 245000,
 "projet": "Rénovation énergétique du groupe scolaire",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"262200330": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 68960,
+"projet": "Voiture en autopartage et installation d'un box à vélos sécurisé sur la commune de Langoat",
+"demarche": "Mobilité Rurales"
 }
 ],
 "243600202": [
@@ -5903,6 +6107,16 @@
 }
 ],
 "214401762": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 35175,
+"verse": 34939,
+"reste": 236,
+"projet": "la réhabilitation groupe scolaire - tranche 2"
+},
 {
 "dispositif": "Fonds vert",
 "annee": 2025,
@@ -7200,6 +7414,15 @@
 "demarche": "Friche – recyclage foncier"
 }
 ],
+"200041648": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 35164,
+"projet": "Equipements du Quai Surcouf - Port du Légué- Saint-Brieuc",
+"demarche": "Mer et Littoral"
+}
+],
 "214400764": [
 {
 "dispositif": "Fonds vert",
@@ -7613,6 +7836,15 @@
 "demarche": "Ingénierie"
 }
 ],
+"200046175": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 400000,
+"projet": "Rénovation du parc d'éclairage public sur le département des Côtes d'Armor",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "212201974": [
 {
 "dispositif": "Fonds vert",
@@ -7674,6 +7906,15 @@
 "montant": 40000,
 "projet": "Etude pré-opérationnelle îlot sur Rue St Germain/Rue du Heume (maillage piétons et densification de l'habitat)",
 "demarche": "Ingénierie"
+}
+],
+"252202122": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 35050,
+"projet": "Animation et suivi de la mise en oeuvre des actions du PAPI Arguenon pour l'année 2024",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "212200414": [
@@ -8077,6 +8318,22 @@
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
+"252901053": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 128000,
+"projet": "Mission d’appui aux communes et EPCI pour la défense des forêts et des landes contre les incendies (DFCI) ",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 50000,
+"projet": "Réserve incendie-écomusée d'Ouessant et espaces naturels en site classé",
+"demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
 "212900385": [
 {
 "dispositif": "Fonds vert",
@@ -8102,12 +8359,46 @@
 "demarche": "Ingénierie"
 }
 ],
+"252901061": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 68032,
+"projet": "Mission de maitrise d’œuvre pour la remise en bon état du système d’endiguement de la digue Rousseau",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
 "212902415": [
 {
 "dispositif": "Fonds vert",
 "annee": 2024,
 "montant": 64605,
 "projet": "Projet de réhabilitation de l'Ehpad Kerlenn - mesures de réduction de la vulnérabilité aux risques inondation",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"200014793": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7000,
+"projet": "Animation du PAPI Aulne 2024",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4400,
+"projet": "Action 1.14 : Etude de solutions de protection locale",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
+"200076669": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 41000,
+"projet": "Etude du renforcement du mur pare embruns pour protéger le port et adaptation de l’appontement",
 "demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
@@ -8476,6 +8767,73 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"253500995": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24286,
+"projet": "SMICTOM Centre Ouest d'Ille et Vilaine",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"200050425": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 57834,
+"projet": "Rénovation globale de tous les points lumineux de la commune ",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 46666,
+"projet": "Rénovation de éclairage public - Points lumineux rattachés aux armoires A01 et A02 (Diverses rues)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 45047,
+"projet": "Rénovation globale de tous les points lumineux de la commune ",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24012,
+"projet": "Renovation globale de tous les points lumineux de la commune ",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 21395,
+"projet": "Points lumineux rattachés aux armoires A02 et A04 (Diverses rues)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11271,
+"projet": "Rénovation de éclairage public - Points lumineux rattachés à l'armoire A01 (Diverses rues)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7885,
+"projet": "Points lumineux rattachés aux armoires A07, A08 et A10 (Diverses rues)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 4883,
+"projet": "Rénovation de éclairage public - Points lumineux rattachés à l'armoire A01 (Diverses rues)",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "213501257": [
 {
 "dispositif": "Fonds vert",
@@ -8501,6 +8859,15 @@
 "montant": 265000,
 "projet": "OPERATION D'ACTIONS FONCIERES - Secteur Rue Jean Morin",
 "demarche": "Recyclage foncier"
+}
+],
+"253502629": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 28560,
+"projet": "SAINT SULPICE LA FORET - Lieu dit L'OLIVERIE - CREATION de 2 Poteaux Incendie",
+"demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
 "213503055": [
@@ -8537,6 +8904,15 @@
 "demarche": "Ingénierie"
 }
 ],
+"200091833": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11400,
+"projet": "Animation et suivi du PEP",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
+}
+],
 "213503279": [
 {
 "dispositif": "Fonds vert",
@@ -8568,6 +8944,15 @@
 "annee": 2024,
 "montant": 9879,
 "projet": "Végétalisation de l'espace naturel de loisirs mutualisé en centre bourg",
+"demarche": "Renaturation des villes et des villages"
+}
+],
+"200093581": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 74790,
+"projet": " Etude de faisabilité de la restauration écologique du Bouillon",
 "demarche": "Renaturation des villes et des villages"
 }
 ],
@@ -9045,12 +9430,30 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"263501256": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 149694,
+"projet": "Rénovation énergétique d'un ensemble immobilier pour y réaliser 3 logements locatifs en coeur de bourg porté par le CCAS de Le Ferré",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "213502784": [
 {
 "dispositif": "Fonds vert",
 "annee": 2024,
 "montant": 200000,
 "projet": "Réhabilitation complète d'un bâtiment ancien et de son annexe - Maison Rouge",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"263502569": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 46217,
+"projet": "Réhabilitation d'un logement du CCAS",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
@@ -9627,6 +10030,145 @@
 "demarche": "Renaturation des villes et des villages"
 }
 ],
+"251801817": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 12460,
+"projet": " Etude préalable au tri à la source des biodéchets",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
+"251801239": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 64525,
+"projet": "Mise en place d'un service de covoiturage sur le territoire d'AggloBus",
+"demarche": "Développement du covoiturage"
+}
+],
+"241800549": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 68719,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 55545,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 33314,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 30317,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 25018,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24872,
+"projet": "Modernisation de l'éclairage public de LA CHAPELLE SAINT URSIN",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24872,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24469,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 24469,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 18003,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 13584,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 10710,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7832,
+"projet": "Modernisation de l'éclairage pblic",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 7552,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 5067,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 2981,
+"projet": "Modernisation de l'éclairage public",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 2549,
+"projet": "Modernisation de l'éclairage public de la commune de GROISES",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "211802053": [
 {
 "dispositif": "Fonds vert",
@@ -9753,6 +10295,15 @@
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
+"200080869": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 374250,
+"projet": "AME 2024 – Fonds Vert",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "212800569": [
 {
 "dispositif": "Fonds vert",
@@ -9778,6 +10329,15 @@
 "montant": 443592,
 "projet": "Réhabilitation de « la briqueterie » : déconstruction des bâtiments dangereux, mise en valeur des zones patrimoniales du site industriel inscrit  (cheminées Hof",
 "demarche": "Recyclage foncier"
+}
+],
+"252855614": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 60000,
+"projet": "Animation, coordination et gestion du CRTE du Pays Dunois",
+"demarche": "Ingénierie"
 }
 ],
 "200070167": [
@@ -10227,6 +10787,15 @@
 "demarche": "Recyclage foncier"
 }
 ],
+"253601587": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 49610,
+"projet": "Animation du Contrat de réussite et de transition écologique du Parc naturel régional de la Brenne",
+"demarche": "Ingénierie"
+}
+],
 "213601784": [
 {
 "dispositif": "Fonds vert",
@@ -10321,6 +10890,15 @@
 "annee": 2024,
 "montant": 35004,
 "projet": "Réaménagement de la place du Général de Gaulle",
+"demarche": "Renaturation des villes et des villages"
+}
+],
+"253601207": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 11174,
+"projet": "Restauration hydromorphologique",
 "demarche": "Renaturation des villes et des villages"
 }
 ],
@@ -10511,6 +11089,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"253700454": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 133736,
+"projet": "Investissement pour un compostage collectif et le recrutement d'un chargé de mission, animation, communication et formation",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
+}
+],
 "213702343": [
 {
 "dispositif": "Fonds vert",
@@ -10544,6 +11131,15 @@
 "annee": 2024,
 "montant": 13882,
 "projet": "Rénovation de l'éclairage publi",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
+"200076545": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 255865,
+"projet": "Rénovation des parcs de luminaires d'éclairage public des collectivités adhérentes du SIEIL37 sur l'année 2024",
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
@@ -10707,6 +11303,22 @@
 "montant": 6017,
 "projet": "Installation d'une bâche à incendie",
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
+}
+],
+"200077899": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 21400,
+"projet": "Stratégie de revalorisation des maisons éclusières du Cher - études préalables avant travaux",
+"demarche": "Ingénierie"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 21400,
+"projet": "Stratégie de revalorisation des maisons éclusières du Cher - études préalables avant travaux",
+"demarche": "Ingénierie"
 }
 ],
 "213701048": [
@@ -11510,6 +12122,15 @@
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
 }
 ],
+"200045938": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 500000,
+"projet": "Renouvellement du parc d'éclairage public énergivore de 37 communes",
+"demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
 "211403993": [
 {
 "dispositif": "Fonds vert",
@@ -12085,6 +12706,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"241400480": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 3913,
+"projet": "RENOVATION ET BAISSE ENERGETIQUE BATIMENT SCOLAIRE ",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "200060432": [
 {
 "dispositif": "Fonds vert",
@@ -12164,6 +12794,15 @@
 "montant": 56803,
 "projet": "Salle polyvalente - restructuration et économies d'énergie - Travaux connexes",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
+"252701990": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 331093,
+"projet": "Instauration d’une solution de collecte et gestion de proximité des biodéchets sur le territoire du SYGOM\n  (27)",
+"demarche": "Soutien au tri à la source et à la valorisation des biodéchets"
 }
 ],
 "212706998": [
@@ -13490,6 +14129,15 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
+"252702691": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 27184,
+"projet": "RÉNOVATION ÉNERGÉTIQUE DE L'ECOLE DE BERENGEVILLE LA CAMPAGNE",
+"demarche": "Rénovation énergétique des bâtiments publics locaux"
+}
+],
 "212700165": [
 {
 "dispositif": "Fonds vert",
@@ -13860,6 +14508,15 @@
 "montant": 7609,
 "projet": "Rénovation du parc d'éclairage public du parking de l'Hôtel de Ville",
 "demarche": "Rénovation des parcs de luminaires d’éclairage public"
+}
+],
+"257602847": [
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 21166,
+"projet": "Elaboration de la Charte 2028-2043 du parc naturel régional des Boucles de la Seine normande - Elaboration collective d'une stratégie de territoire résilient au",
+"demarche": "Ingénierie"
 }
 ],
 "217603950": [
@@ -14506,6 +15163,16 @@
 }
 ],
 "214400509": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 45664,
+"verse": 45664,
+"reste": 0,
+"projet": "Création d'une boucle d'eau tempérée à énergie géothermique à Crossac"
+},
 {
 "dispositif": "Fonds vert",
 "annee": 2024,
@@ -15672,6 +16339,16 @@
 ],
 "217201243": [
 {
+"dispositif": "Région Pays de la Loire",
+"aide": "PEEL  AAP Rénovation exemplaire",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 100000,
+"verse": 70000,
+"reste": 30000,
+"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE D'ECOMMOY"
+},
+{
 "dispositif": "Fonds vert",
 "annee": 2024,
 "montant": 18108,
@@ -16563,290 +17240,6 @@
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
-"214400681": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Bätiments publics",
-"annee": 2025,
-"date": "2025-05-27",
-"montant": 25246,
-"verse": 25246,
-"reste": 0,
-"projet": "Rénovation de l'école publique les 3 chênes' - 24 bis rue de la Roche Buttée à GUENROUET"
-}
-],
-"215301003": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Logements locatifs communaux",
-"annee": 2025,
-"date": "2025-12-04",
-"montant": 76521,
-"verse": 76521,
-"reste": 0,
-"projet": "la réhabilitation de 3 maisons d'habitation 2-4-6 et 8 place du Général de Gaulle à Fougerolles du Plessis"
-}
-],
-"218500247": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-03-10",
-"montant": 100000,
-"verse": 80000,
-"reste": 20000,
-"projet": "la restauration intérieure de l'église Saint-Etienne (tranche optionnelle 4)"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-09-05",
-"montant": 80000,
-"verse": 80000,
-"reste": 0,
-"projet": "les travaux de restauration du bas côté sud et de la nef incluant l'étude dendrochronologique de l'église Saint Etienne"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-03-13",
-"montant": 46598,
-"verse": 46598,
-"reste": 0,
-"projet": "les travaux de restauration du transept et du choeur de l'église Saint-Etienne"
-}
-],
-"217201193": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-09-15",
-"montant": 30000,
-"verse": 30000,
-"reste": 0,
-"projet": "l'aménagement d'un parc paysager et création d'une voie douce"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-05-13",
-"montant": 54546,
-"verse": 54546,
-"reste": 0,
-"projet": "Remplacement des menuiseries extérieures et restauration des volets intérieurs du Presbytère"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-05-27",
-"montant": 24287,
-"verse": 24287,
-"reste": 0,
-"projet": "PLIC : Aménagement du centre bourg"
-}
-],
-"200075547": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2025,
-"date": "2025-11-03",
-"montant": 40000,
-"verse": 40000,
-"reste": 0,
-"projet": "Création de la Maison France Services (travaux d'implantation) sur la commune déléguée de Gennes à l'échelle de la commune nouvelle de Gennes-Val-de-Loire"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "réserves naturelles régionales",
-"annee": 2025,
-"date": "2025-12-09",
-"montant": 36645,
-"verse": 36645,
-"reste": 0,
-"projet": "les actions d'investissement (TU2 A 4-TU7-TE9-SE1-SE3 A 5-SE7 A 17-SE19-SE21-AD5), pour l'année 2025, dans le cadre de la RNR Joreau 2022-2025"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2025,
-"date": "2025-11-13",
-"montant": 28953,
-"verse": 28953,
-"reste": 0,
-"projet": "Aménagement de la rue du Comté de Castellanne à Chênehutte Trèves Cunault - Gennes Val de Loire"
-}
-],
-"217202696": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-07-30",
-"montant": 78044,
-"verse": 78044,
-"reste": 0,
-"projet": "L'aménagement du lac (phase 1)"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2025,
-"date": "2025-08-21",
-"montant": 37405,
-"verse": 37405,
-"reste": 0,
-"projet": "Rénovation de l'éclairage public - commune de Saint Calais"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Relance Investissement Intercommunal - Territoires CTR",
-"annee": 2025,
-"date": "2025-07-10",
-"montant": 35000,
-"verse": 35000,
-"reste": 0,
-"projet": "L'aménagement du lac (phase 1)"
-}
-],
-"215300724": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de La Loire Relance Investissement Communal",
-"annee": 2025,
-"date": "2025-02-27",
-"montant": 37500,
-"verse": 37500,
-"reste": 0,
-"projet": "PLRIC : Construction d'une nouvelle salle polyvalente"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-02-11",
-"montant": 27123,
-"verse": 27123,
-"reste": 0,
-"projet": "la restauration de la rose Sud et d'une partie de la façade sud - ouest de l'église communale de Commer"
-}
-],
-"218500171": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-05-06",
-"montant": 84099,
-"verse": 84099,
-"reste": 0,
-"projet": "Restauration du clocher de l'église Saint-Laurent (phase 1)"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-07-04",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : Construction Ilôt Place Saint Laurent (construction d'un Bar et d'une halle)"
-}
-],
-"214901092": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds d'urgence santé aux communes et intercommunalités",
-"annee": 2025,
-"date": "2025-08-28",
-"montant": 35000,
-"verse": 35000,
-"reste": 0,
-"projet": "Construction d'un pôle santé, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
-}
-],
-"200054815": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-06-18",
-"montant": 49086,
-"verse": 35405,
-"reste": 13681,
-"projet": "Construction d'un accueil périscolaire au sein du groupe scolaire Robert Doisneau à Divatte sur Loire"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-09-12",
-"montant": 77724,
-"verse": 77724,
-"reste": 0,
-"projet": "L'acquisition d'un bâtiment pour la création d'un espace à vocation dernier commerce sur la commune déléguée de Barbechat"
-}
-],
-"217201821": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-02-03",
-"montant": 62490,
-"verse": 62490,
-"reste": 0,
-"projet": "La rénovation des vestiaires et l'agrandissement du terrain de football du stade Roland Boussard"
-}
-],
-"200057032": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
-"annee": 2026,
-"date": "2026-01-22",
-"montant": 300000,
-"verse": 182568,
-"reste": 117432,
-"projet": "Amélioration de l'accès au point d'arrêt routier Mairie' à Pré-en-Pail-Saint-Samson - Ligne 113 Aléop"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2025,
-"date": "2025-12-05",
-"montant": 200000,
-"verse": 200000,
-"reste": 0,
-"projet": "Fonds régional de reconquête des centres bourgs - Commune de Pré-en-Pail Saint-Samson - Réhabilitation extension d'un bâtiment en vue d'y installer l'accueil de"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2025,
-"date": "2025-05-27",
-"montant": 200000,
-"verse": 200000,
-"reste": 0,
-"projet": "Fonds régional de reconquête  des centres bourgs - Commune de Pré-en-Pail Saint Samson - Rénovation d'une habitation pour création de 3 logements et requalifica"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-12-17",
-"montant": 101364,
-"verse": 101364,
-"reste": 0,
-"projet": "La réhabilitation de la salle Polyvalente Benjamin Merchin - Aménagement d'une salle de spectacles et de loisirs"
-}
-],
 "218502003": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -16893,50 +17286,6 @@
 "projet": "Fonds école : Construction d'un nouveau restaurant scolaire"
 }
 ],
-"200082543": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2025,
-"date": "2025-04-24",
-"montant": 52315,
-"verse": 52315,
-"reste": 0,
-"projet": "FRR - Réaménagement urbain des rues de Courgains, Mohain et Gaugusse - Marolles les Braults"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2025,
-"date": "2025-01-24",
-"montant": 28138,
-"verse": 28138,
-"reste": 0,
-"projet": "FRCV : Changement du sol sportif du gymnase municipal"
-}
-],
-"217201300": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-03",
-"montant": 48608,
-"verse": 48608,
-"reste": 0,
-"projet": "PLIC :"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds Régional Jeunesse et Territoires",
-"annee": 2025,
-"date": "2025-01-24",
-"montant": 25000,
-"verse": 25000,
-"reste": 0,
-"projet": "Fonds régional Jeunesse et Territoire - Construction d'une salle de restauration scolaire et périscolaire"
-}
-],
 "217200898": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -16971,6 +17320,28 @@
 "projet": "FRCV : AMENAGEMENT D'UNE MEDIATHEQUE EN COEUR DE BOURG"
 }
 ],
+"200082543": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2025,
+"date": "2025-04-24",
+"montant": 52315,
+"verse": 52315,
+"reste": 0,
+"projet": "FRR - Réaménagement urbain des rues de Courgains, Mohain et Gaugusse - Marolles les Braults"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2025,
+"date": "2025-01-24",
+"montant": 28138,
+"verse": 28138,
+"reste": 0,
+"projet": "FRCV : Changement du sol sportif du gymnase municipal"
+}
+],
 "214402174": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -16993,16 +17364,48 @@
 "projet": "FRCV : Construction de la Halle du Miron et aménagements des espaces publics"
 }
 ],
-"214400392": [
+"217201300": [
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "Pays de la Loire Investissement Communal",
 "annee": 2025,
-"date": "2025-10-13",
-"montant": 34726,
-"verse": 34726,
+"date": "2025-12-03",
+"montant": 48608,
+"verse": 48608,
 "reste": 0,
-"projet": "PLIC : Construction d'un commerce multiservices sur la commune de Cheix-en-Retz"
+"projet": "PLIC :"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds Régional Jeunesse et Territoires",
+"annee": 2025,
+"date": "2025-01-24",
+"montant": 25000,
+"verse": 25000,
+"reste": 0,
+"projet": "Fonds régional Jeunesse et Territoire - Construction d'une salle de restauration scolaire et périscolaire"
+}
+],
+"218500171": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2025,
+"date": "2025-05-06",
+"montant": 84099,
+"verse": 84099,
+"reste": 0,
+"projet": "Restauration du clocher de l'église Saint-Laurent (phase 1)"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-07-04",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : Construction Ilôt Place Saint Laurent (construction d'un Bar et d'une halle)"
 }
 ],
 "217200997": [
@@ -17015,6 +17418,30 @@
 "verse": 50000,
 "reste": 0,
 "projet": "PLIC : Aménagement de la rue des Tisserands avec création de parkings végétalisés et liaisons douces PMR"
+}
+],
+"217201227": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-09-18",
+"montant": 34890,
+"verse": 34890,
+"reste": 0,
+"projet": "PLIC : Cheminement piétonnier/Liaison douce"
+}
+],
+"214400392": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-10-13",
+"montant": 34726,
+"verse": 34726,
+"reste": 0,
+"projet": "PLIC : Construction d'un commerce multiservices sur la commune de Cheix-en-Retz"
 }
 ],
 "217203157": [
@@ -17059,16 +17486,98 @@
 "projet": "Création d'un terrain double PADEL"
 }
 ],
-"217202084": [
+"218501443": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"aide": "monuments historiques protégés",
 "annee": 2026,
-"date": "2026-04-07",
-"montant": 60000,
-"verse": 60000,
+"date": "2026-01-22",
+"montant": 100000,
+"verse": 50000,
+"reste": 50000,
+"projet": "les travaux de restauration du choeur, du clocher et la sauvegarde des décors peints de l'église"
+}
+],
+"218502599": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-06-25",
+"montant": 63071,
+"verse": 50457,
+"reste": 12614,
+"projet": "Restauration (tranche 1) extérieurs élévation Nord et tour clocher de l'église"
+}
+],
+"217202514": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-10-27",
+"montant": 100000,
+"verse": 100000,
 "reste": 0,
-"projet": "La reconstruction d'un restaurant"
+"projet": "Aide à la restauration des monuments historiques - COMMUNE DE RENE"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-03-20",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "la restauration du clocher de l'église Saint-Pierre (tranche 1)"
+}
+],
+"215300872": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2026,
+"date": "2026-06-16",
+"montant": 29796,
+"verse": 29796,
+"reste": 0,
+"projet": "ERNP - Eglise Saint-Pierre et Saint-Paul- Restauration des toitures"
+}
+],
+"215301276": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2026,
+"date": "2026-05-28",
+"montant": 90000,
+"verse": 90000,
+"reste": 0,
+"projet": "Aménagement de la rue de Couterne (tranche 1)"
+}
+],
+"217202233": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Aménagement liés au Vélo",
+"annee": 2026,
+"date": "2026-11-26",
+"montant": 190000,
+"verse": 175264,
+"reste": 14736,
+"projet": "l'aménagement d'une passerelle à Noyen sur Sarthe - itinéraire Sablé sur Sarthe - La Suze"
+}
+],
+"218500726": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds régional de développement des communes",
+"annee": 2026,
+"date": "2026-04-03",
+"montant": 50000,
+"verse": 25000,
+"reste": 25000,
+"projet": "FRDC : Restructuration de la salle des sports"
 }
 ],
 "218501898": [
@@ -17093,38 +17602,28 @@
 "projet": "PLRIC : Travaux de rénovation énergétique, de restructuration et d'extension de la salle polyvalente Constant Guyon"
 }
 ],
-"214901308": [
+"217202084": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Relance Investissement Intercommunal  Territoires CDM",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
 "annee": 2026,
-"date": "2026-07-02",
-"montant": 150000,
-"verse": 150000,
+"date": "2026-04-07",
+"montant": 60000,
+"verse": 60000,
 "reste": 0,
-"projet": "Le réaménagement d'un bâtiment partagé en cœur de bourg"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-05-07",
-"montant": 34884,
-"verse": 34884,
-"reste": 0,
-"projet": "la préservation et la mise en sécurité de l'église Saint Martin de Vertou"
+"projet": "La reconstruction d'un restaurant"
 }
 ],
-"218500726": [
+"214401820": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds régional de développement des communes",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
 "annee": 2026,
-"date": "2026-04-03",
-"montant": 50000,
-"verse": 25000,
-"reste": 25000,
-"projet": "FRDC : Restructuration de la salle des sports"
+"date": "2026-11-26",
+"montant": 110816,
+"verse": 110816,
+"reste": 0,
+"projet": "FRCV : Réhabilitation de la maison des associations en office de tourisme intercommunal, logement saisonnier et tiers-lieu"
 }
 ],
 "218502847": [
@@ -17151,42 +17650,6 @@
 "projet": "PLIC : ACCUEIL PERISCOLAIRE ET CENTRE DE LOISIRS"
 }
 ],
-"218501963": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-10-14",
-"montant": 50000,
-"verse": 30817,
-"reste": 19183,
-"projet": "PLIC : contruction d'une salle polyvalente à dominante culturelle"
-}
-],
-"214400566": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-05-21",
-"montant": 97220,
-"verse": 97220,
-"reste": 0,
-"projet": "Contrat Pays de la Loire 2026, Conception et réalisation d'un pumptrack à Faye de Bretagne"
-}
-],
-"214402166": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-10-09",
-"montant": 192649,
-"verse": 154119,
-"reste": 38530,
-"projet": "extension d'une maison de santé pluridisciplinaire de Vieillevigne"
-}
-],
 "245300223": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17209,220 +17672,346 @@
 "projet": "extension du Pôle santé de Grez-en-Bouère"
 }
 ],
-"218501443": [
+"214400848": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
+"aide": "Contrat Pays de la Loire 2026",
 "annee": 2026,
-"date": "2026-01-22",
-"montant": 100000,
-"verse": 50000,
-"reste": 50000,
-"projet": "les travaux de restauration du choeur, du clocher et la sauvegarde des décors peints de l'église"
+"date": "2026-11-24",
+"montant": 43659,
+"verse": 34927,
+"reste": 8732,
+"projet": "végétalisation de la cour de l'école élémentaire publique Maxime Marchand"
 }
 ],
-"217202514": [
+"218501963": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2026,
-"date": "2026-10-27",
-"montant": 100000,
-"verse": 100000,
+"date": "2026-10-14",
+"montant": 50000,
+"verse": 30817,
+"reste": 19183,
+"projet": "PLIC : contruction d'une salle polyvalente à dominante culturelle"
+}
+],
+"214402166": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-23",
+"montant": 192649,
+"verse": 192649,
 "reste": 0,
-"projet": "Aide à la restauration des monuments historiques - COMMUNE DE RENE"
+"projet": "extension d'une maison de santé pluridisciplinaire de Vieillevigne"
+}
+],
+"214400566": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-05-21",
+"montant": 97220,
+"verse": 97220,
+"reste": 0,
+"projet": "Contrat Pays de la Loire 2026, Conception et réalisation d'un pumptrack à Faye de Bretagne"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 93347,
+"verse": 85519,
+"reste": 7828,
+"projet": "Extension du restaurant municipal scolaire et aménagement de ses espaces"
+}
+],
+"217201193": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-09-15",
+"montant": 30000,
+"verse": 30000,
+"reste": 0,
+"projet": "l'aménagement d'un parc paysager et création d'une voie douce"
 },
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "monuments historiques protégés",
 "annee": 2025,
-"date": "2025-03-20",
-"montant": 50000,
-"verse": 50000,
+"date": "2025-05-13",
+"montant": 54546,
+"verse": 54546,
 "reste": 0,
-"projet": "la restauration du clocher de l'église Saint-Pierre (tranche 1)"
-}
-],
-"218502599": [
+"projet": "Remplacement des menuiseries extérieures et restauration des volets intérieurs du Presbytère"
+},
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-06-25",
-"montant": 63071,
-"verse": 50457,
-"reste": 12614,
-"projet": "Restauration (tranche 1) extérieurs élévation Nord et tour clocher de l'église"
-}
-],
-"215301276": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2026,
-"date": "2026-05-28",
-"montant": 90000,
-"verse": 90000,
-"reste": 0,
-"projet": "Aménagement de la rue de Couterne (tranche 1)"
-}
-],
-"215300872": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2026,
-"date": "2026-06-16",
-"montant": 29796,
-"verse": 29796,
-"reste": 0,
-"projet": "ERNP - Eglise Saint-Pierre et Saint-Paul- Restauration des toitures"
-}
-],
-"217202233": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Aménagement liés au Vélo",
-"annee": 2026,
-"date": "2026-02-09",
-"montant": 190000,
-"verse": 94791,
-"reste": 95209,
-"projet": "l'aménagement d'une passerelle à Noyen sur Sarthe - itinéraire Sablé sur Sarthe - La Suze"
-}
-],
-"217201037": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2025,
-"date": "2025-08-22",
-"montant": 91766,
-"verse": 91766,
+"date": "2025-05-27",
+"montant": 24287,
+"verse": 24287,
 "reste": 0,
-"projet": "Restauration des toitures du choeur, du transept et de la sacristie de l'église Notre-Dame"
+"projet": "PLIC : Aménagement du centre bourg"
 }
 ],
-"214901142": [
+"214901308": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Relance Investissement Intercommunal  Territoires CDM",
+"annee": 2026,
+"date": "2026-07-02",
+"montant": 150000,
+"verse": 150000,
+"reste": 0,
+"projet": "Le réaménagement d'un bâtiment partagé en cœur de bourg"
+},
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "Edifices religieux non protégés",
 "annee": 2025,
-"date": "2025-08-21",
-"montant": 25422,
-"verse": 25422,
+"date": "2025-05-07",
+"montant": 34884,
+"verse": 34884,
 "reste": 0,
-"projet": "la restauration des toitures et façades de l'église"
+"projet": "la préservation et la mise en sécurité de l'église Saint Martin de Vertou"
 }
 ],
-"217200906": [
+"214400681": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Bätiments publics",
+"annee": 2025,
+"date": "2025-05-27",
+"montant": 25246,
+"verse": 25246,
+"reste": 0,
+"projet": "Rénovation de l'école publique les 3 chênes' - 24 bis rue de la Roche Buttée à GUENROUET"
+}
+],
+"218500247": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-03-10",
+"montant": 100000,
+"verse": 80000,
+"reste": 20000,
+"projet": "la restauration intérieure de l'église Saint-Etienne (tranche optionnelle 4)"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-09-05",
+"montant": 80000,
+"verse": 80000,
+"reste": 0,
+"projet": "les travaux de restauration du bas côté sud et de la nef incluant l'étude dendrochronologique de l'église Saint Etienne"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-03-13",
+"montant": 46598,
+"verse": 46598,
+"reste": 0,
+"projet": "les travaux de restauration du transept et du choeur de l'église Saint-Etienne"
+}
+],
+"215301003": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Logements locatifs communaux",
+"annee": 2025,
+"date": "2025-12-04",
+"montant": 76521,
+"verse": 76521,
+"reste": 0,
+"projet": "la réhabilitation de 3 maisons d'habitation 2-4-6 et 8 place du Général de Gaulle à Fougerolles du Plessis"
+}
+],
+"215300724": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de La Loire Relance Investissement Communal",
+"annee": 2025,
+"date": "2025-02-27",
+"montant": 37500,
+"verse": 37500,
+"reste": 0,
+"projet": "PLRIC : Construction d'une nouvelle salle polyvalente"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2025,
+"date": "2025-02-11",
+"montant": 27123,
+"verse": 27123,
+"reste": 0,
+"projet": "la restauration de la rose Sud et d'une partie de la façade sud - ouest de l'église communale de Commer"
+}
+],
+"217202696": [
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "Contrats Territoires - Région 2020 (CTR 2020)",
 "annee": 2025,
-"date": "2025-02-17",
-"montant": 213963,
-"verse": 213963,
+"date": "2025-07-30",
+"montant": 78044,
+"verse": 78044,
 "reste": 0,
-"projet": "la construction d'une salle sportive multi-activités"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds d'urgence santé aux communes et intercommunalités",
-"annee": 2025,
-"date": "2025-11-04",
-"montant": 32544,
-"verse": 32544,
-"reste": 0,
-"projet": "Rénovation et modernisation des cabinets dentaires du centre municipal de santé, au titre du dispositif régional Fonds d'urgence pour le maintien des profession"
-}
-],
-"214400491": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2026,
-"date": "2026-10-16",
-"montant": 150000,
-"verse": 60555,
-"reste": 89445,
-"projet": "FRCV : Réhabilitation du complexe sportif"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Bätiments publics",
-"annee": 2026,
-"date": "2026-01-20",
-"montant": 100000,
-"verse": 30000,
-"reste": 70000,
-"projet": "Rénovation du groupe scolaire Bernard Lalande - avenue des Moulins LE CROISIC"
+"projet": "L'aménagement du lac (phase 1)"
 },
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "petites cités de caractères",
 "annee": 2025,
-"date": "2025-01-22",
-"montant": 90000,
-"verse": 90000,
+"date": "2025-08-21",
+"montant": 37405,
+"verse": 37405,
 "reste": 0,
-"projet": "Aménagements urbains aux abords de la plage de Port Lin -Place de Gaulle"
-}
-],
-"214903700": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-10-09",
-"montant": 94978,
-"verse": 47489,
-"reste": 47489,
-"projet": "Restauration de la nef (tranche optionnelle) de l'église Saint André, à Verrie."
-}
-],
-"214400434": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-06-09",
-"montant": 50096,
-"verse": 50096,
-"reste": 0,
-"projet": "Restauration des voûtes (Tranche 1/4 - bas côtés sud et nord) de l'église de la Trinité"
+"projet": "Rénovation de l'éclairage public - commune de Saint Calais"
 },
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-06-09",
-"montant": 30000,
-"verse": 30000,
-"reste": 0,
-"projet": "Aide à la restauration des monuments historiques - 44 - Eglise de la Trinité"
-}
-],
-"217201755": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2026,
-"date": "2026-09-11",
-"montant": 38804,
-"verse": 35555,
-"reste": 3249,
-"projet": "Enfouissement des réseaux et rénovation de l'éclairage public rue des prés"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"aide": "Pays de la Loire Relance Investissement Intercommunal - Territoires CTR",
 "annee": 2025,
-"date": "2025-09-22",
+"date": "2025-07-10",
 "montant": 35000,
 "verse": 35000,
 "reste": 0,
-"projet": "Aménagement des combles de la maison médicale communale, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
+"projet": "L'aménagement du lac (phase 1)"
+}
+],
+"200075547": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2025,
+"date": "2025-11-03",
+"montant": 40000,
+"verse": 40000,
+"reste": 0,
+"projet": "Création de la Maison France Services (travaux d'implantation) sur la commune déléguée de Gennes à l'échelle de la commune nouvelle de Gennes-Val-de-Loire"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "réserves naturelles régionales",
+"annee": 2025,
+"date": "2025-12-09",
+"montant": 36645,
+"verse": 36645,
+"reste": 0,
+"projet": "les actions d'investissement (TU2 A 4-TU7-TE9-SE1-SE3 A 5-SE7 A 17-SE19-SE21-AD5), pour l'année 2025, dans le cadre de la RNR Joreau 2022-2025"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-11-13",
+"montant": 28953,
+"verse": 28953,
+"reste": 0,
+"projet": "Aménagement de la rue du Comté de Castellanne à Chênehutte Trèves Cunault - Gennes Val de Loire"
+}
+],
+"214901092": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"annee": 2025,
+"date": "2025-08-28",
+"montant": 35000,
+"verse": 35000,
+"reste": 0,
+"projet": "Construction d'un pôle santé, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
+}
+],
+"200054815": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-06-18",
+"montant": 49086,
+"verse": 35405,
+"reste": 13681,
+"projet": "Construction d'un accueil périscolaire au sein du groupe scolaire Robert Doisneau à Divatte sur Loire"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-09-12",
+"montant": 77724,
+"verse": 77724,
+"reste": 0,
+"projet": "L'acquisition d'un bâtiment pour la création d'un espace à vocation dernier commerce sur la commune déléguée de Barbechat"
+}
+],
+"200057032": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
+"annee": 2026,
+"date": "2026-01-22",
+"montant": 300000,
+"verse": 182568,
+"reste": 117432,
+"projet": "Amélioration de l'accès au point d'arrêt routier Mairie' à Pré-en-Pail-Saint-Samson - Ligne 113 Aléop"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2025,
+"date": "2025-12-05",
+"montant": 200000,
+"verse": 200000,
+"reste": 0,
+"projet": "Fonds régional de reconquête des centres bourgs - Commune de Pré-en-Pail Saint-Samson - Réhabilitation extension d'un bâtiment en vue d'y installer l'accueil de"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2025,
+"date": "2025-05-27",
+"montant": 200000,
+"verse": 200000,
+"reste": 0,
+"projet": "Fonds régional de reconquête  des centres bourgs - Commune de Pré-en-Pail Saint Samson - Rénovation d'une habitation pour création de 3 logements et requalifica"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-12-17",
+"montant": 101364,
+"verse": 101364,
+"reste": 0,
+"projet": "La réhabilitation de la salle Polyvalente Benjamin Merchin - Aménagement d'une salle de spectacles et de loisirs"
+}
+],
+"217201821": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-02-03",
+"montant": 62490,
+"verse": 62490,
+"reste": 0,
+"projet": "La rénovation des vestiaires et l'agrandissement du terrain de football du stade Roland Boussard"
 }
 ],
 "214401440": [
@@ -17457,6 +18046,18 @@
 "verse": 28489,
 "reste": 0,
 "projet": "COMMUNE DE VILLENEUVE EN PERSEIGNE - Animation du site Natura 2000 Bocage à Osmoderma eremita au nord de la forêt de perseigne 2023-2024 - ZSC FR 520004 sur la "
+}
+],
+"217201037": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-08-22",
+"montant": 91766,
+"verse": 91766,
+"reste": 0,
+"projet": "Restauration des toitures du choeur, du transept et de la sacristie de l'église Notre-Dame"
 }
 ],
 "218500619": [
@@ -17503,6 +18104,18 @@
 "projet": "rénovation de la toiture de l'église Saint-Charles Borromée"
 }
 ],
+"214901142": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2025,
+"date": "2025-08-21",
+"montant": 25422,
+"verse": 25422,
+"reste": 0,
+"projet": "la restauration des toitures et façades de l'église"
+}
+],
 "214401424": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17513,6 +18126,28 @@
 "verse": 30000,
 "reste": 0,
 "projet": "réhabilitation de la Chapelle Garreau, à Remouillé"
+}
+],
+"217200906": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-02-17",
+"montant": 213963,
+"verse": 213963,
+"reste": 0,
+"projet": "la construction d'une salle sportive multi-activités"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"annee": 2025,
+"date": "2025-11-04",
+"montant": 32544,
+"verse": 32544,
+"reste": 0,
+"projet": "Rénovation et modernisation des cabinets dentaires du centre municipal de santé, au titre du dispositif régional Fonds d'urgence pour le maintien des profession"
 }
 ],
 "218501138": [
@@ -17591,30 +18226,6 @@
 "projet": "La construction d'une gendarmerie"
 }
 ],
-"217200567": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-10-13",
-"montant": 49849,
-"verse": 49849,
-"reste": 0,
-"projet": "PLIC : Aménagement du centre-bourg (cheminement piéton et végétalisation)"
-}
-],
-"218502946": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2025,
-"date": "2025-12-17",
-"montant": 150000,
-"verse": 150000,
-"reste": 0,
-"projet": "FRCV : Construction d'un centre de bien être et de remise en forme"
-}
-],
 "217203199": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17625,76 +18236,6 @@
 "verse": 30000,
 "reste": 0,
 "projet": "Réfection énergétique de l'éclairage public"
-}
-],
-"218500569": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-12",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : construction de 5 logements"
-}
-],
-"214401267": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-04-07",
-"montant": 176606,
-"verse": 176606,
-"reste": 0,
-"projet": "Extension du pôle scolaire de La Plaine sur Mer pour y installer l'APS/ALSH"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-05-11",
-"montant": 50000,
-"verse": 25210,
-"reste": 24790,
-"projet": "Aménagement de liaisons cyclables pour desservir le centre bourg de La Plaine sur Mer"
-}
-],
-"214400467": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-11-06",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : Extension de la Mairie et aménagement d'espaces d'accueil pour les partenaires économiques et sociaux"
-}
-],
-"218503035": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-10-10",
-"montant": 36316,
-"verse": 36316,
-"reste": 0,
-"projet": "PLIC : TRAVAUX DE REHABILITATION D'UN BATIMENT COMMUNAL : LE MARCHE COUVERT"
-}
-],
-"214902991": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds Régional Jeunesse et Territoires",
-"annee": 2026,
-"date": "2026-01-20",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "Fonds régional Jeunesse et Territoire - Restructuration du restaurant scolaire"
 }
 ],
 "217200351": [
@@ -17721,6 +18262,112 @@
 "projet": "la création d'une maison d'assistantes maternelles"
 }
 ],
+"218502946": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2025,
+"date": "2025-12-17",
+"montant": 150000,
+"verse": 150000,
+"reste": 0,
+"projet": "FRCV : Construction d'un centre de bien être et de remise en forme"
+}
+],
+"214902991": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds Régional Jeunesse et Territoires",
+"annee": 2026,
+"date": "2026-01-20",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "Fonds régional Jeunesse et Territoire - Restructuration du restaurant scolaire"
+}
+],
+"218500569": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-12-12",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : construction de 5 logements"
+}
+],
+"214400467": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-11-06",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : Extension de la Mairie et aménagement d'espaces d'accueil pour les partenaires économiques et sociaux"
+}
+],
+"218503035": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-10-10",
+"montant": 36316,
+"verse": 36316,
+"reste": 0,
+"projet": "PLIC : TRAVAUX DE REHABILITATION D'UN BATIMENT COMMUNAL : LE MARCHE COUVERT"
+}
+],
+"214401267": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-04-07",
+"montant": 176606,
+"verse": 176606,
+"reste": 0,
+"projet": "Extension du pôle scolaire de La Plaine sur Mer pour y installer l'APS/ALSH"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-05-11",
+"montant": 50000,
+"verse": 25210,
+"reste": 24790,
+"projet": "Aménagement de liaisons cyclables pour desservir le centre bourg de La Plaine sur Mer"
+}
+],
+"217200567": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-10-13",
+"montant": 49849,
+"verse": 49849,
+"reste": 0,
+"projet": "PLIC : Aménagement du centre-bourg (cheminement piéton et végétalisation)"
+}
+],
+"214402141": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-04-24",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : EXTENSION & REHABILITATION D'UN COMMERCE DE PROXIMITE SUPERETTE"
+}
+],
 "217201326": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17743,16 +18390,124 @@
 "projet": "la réfection du complexe sportif évolutif couvert (COSEC) incluant l'aménagement des salles d'activités et la réhabilitation du restaurant scolaire"
 }
 ],
-"214402141": [
+"214903700": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-04-24",
-"montant": 50000,
-"verse": 50000,
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-10-09",
+"montant": 94978,
+"verse": 47489,
+"reste": 47489,
+"projet": "Restauration de la nef (tranche optionnelle) de l'église Saint André, à Verrie."
+}
+],
+"214400434": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-06-09",
+"montant": 50096,
+"verse": 50096,
 "reste": 0,
-"projet": "PLIC : EXTENSION & REHABILITATION D'UN COMMERCE DE PROXIMITE SUPERETTE"
+"projet": "Restauration des voûtes (Tranche 1/4 - bas côtés sud et nord) de l'église de la Trinité"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-06-09",
+"montant": 30000,
+"verse": 30000,
+"reste": 0,
+"projet": "Aide à la restauration des monuments historiques - 44 - Eglise de la Trinité"
+}
+],
+"218503050": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 30000,
+"verse": 30000,
+"reste": 0,
+"projet": "Restauration de l'église Notre Dame de l'Assomption (tranches 2 et 3) chevet, absidioles et transept sud- COMMUNE DE VOUVANT"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-03-14",
+"montant": 48261,
+"verse": 48261,
+"reste": 0,
+"projet": "la restauration (tranche 1) du clocher de l'église Notre-Dame-de-l'Assomption à Vouvant"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-12-17",
+"montant": 45660,
+"verse": 45660,
+"reste": 0,
+"projet": "Aménagement de la rue de Lusignan et des espaces voisins"
+}
+],
+"214400491": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2026,
+"date": "2026-10-16",
+"montant": 150000,
+"verse": 60555,
+"reste": 89445,
+"projet": "FRCV : Réhabilitation du complexe sportif"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Bätiments publics",
+"annee": 2026,
+"date": "2026-01-20",
+"montant": 100000,
+"verse": 30000,
+"reste": 70000,
+"projet": "Rénovation du groupe scolaire Bernard Lalande - avenue des Moulins LE CROISIC"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-01-22",
+"montant": 90000,
+"verse": 90000,
+"reste": 0,
+"projet": "Aménagements urbains aux abords de la plage de Port Lin -Place de Gaulle"
+}
+],
+"217201755": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2026,
+"date": "2026-09-11",
+"montant": 38804,
+"verse": 35555,
+"reste": 3249,
+"projet": "Enfouissement des réseaux et rénovation de l'éclairage public rue des prés"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"annee": 2025,
+"date": "2025-09-22",
+"montant": 35000,
+"verse": 35000,
+"reste": 0,
+"projet": "Aménagement des combles de la maison médicale communale, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
 }
 ],
 "215302464": [
@@ -17767,30 +18522,6 @@
 "projet": "La rénovation du complexe sportif"
 }
 ],
-"200057628": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2026,
-"date": "2026-05-28",
-"montant": 200000,
-"verse": 200000,
-"reste": 0,
-"projet": "FRR des centres villes et des centres bourgs - Mouilleron Saint Germain - Démolition et reconstruction de commerces et services sur les ilots en coeur de bourg"
-}
-],
-"214401309": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2026,
-"date": "2026-09-15",
-"montant": 99059,
-"verse": 88937,
-"reste": 10122,
-"projet": "FRCV : AIRE DE LOISIRS ET PUMPTRACK"
-}
-],
 "218502425": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17803,16 +18534,16 @@
 "projet": "reconstruction du théâtre Saint Joseph et de la salle de convivialité à Saint-Mars-La-Réorthe"
 }
 ],
-"218500882": [
+"214401309": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
 "annee": 2026,
-"date": "2026-03-09",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "la restructuration du complexe sportif - Phase 1"
+"date": "2026-09-15",
+"montant": 99059,
+"verse": 88937,
+"reste": 10122,
+"projet": "FRCV : AIRE DE LOISIRS ET PUMPTRACK"
 }
 ],
 "217203579": [
@@ -17849,6 +18580,98 @@
 "projet": "Aménagement d'une liaison douce Rue du Point du jour"
 }
 ],
+"214400327": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-07-15",
+"montant": 49086,
+"verse": 47560,
+"reste": 1526,
+"projet": "Reconstruction des vestiaires de football"
+}
+],
+"218500882": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-03-09",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "la restructuration du complexe sportif - Phase 1"
+}
+],
+"200057628": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2026,
+"date": "2026-05-28",
+"montant": 200000,
+"verse": 200000,
+"reste": 0,
+"projet": "FRR des centres villes et des centres bourgs - Mouilleron Saint Germain - Démolition et reconstruction de commerces et services sur les ilots en coeur de bourg"
+}
+],
+"215302191": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "PIE - Projets EnR",
+"annee": 2025,
+"date": "2025-11-06",
+"montant": 64598,
+"verse": 64598,
+"reste": 0,
+"projet": "Appel à projets 2022 Energies Renouvelables et Réseaux - COMMUNE DE SAINT GEORGES BUTTAVENT"
+}
+],
+"214902157": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-11-17",
+"montant": 68179,
+"verse": 68179,
+"reste": 0,
+"projet": "l'aménagement du secteur du Prieuré des Nobis de Montreuil Bellay"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-09-10",
+"montant": 40250,
+"verse": 40250,
+"reste": 0,
+"projet": "Aménagements des espaces extérieurs de l'Hôtel de Ville"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-11-13",
+"montant": 34348,
+"verse": 34348,
+"reste": 0,
+"projet": "Restauration de la courtine Nord 'Dovalle' phase 1/2 et sécurisation"
+}
+],
+"218500163": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds régional de développement des communes",
+"annee": 2026,
+"date": "2026-05-28",
+"montant": 50000,
+"verse": 48325,
+"reste": 1675,
+"projet": "FRDC : Renouvellement urbain d'îlot de centre bourg (commerce + logements)"
+}
+],
 "218501385": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -17873,52 +18696,16 @@
 "projet": "PLRIC : Pays de la Loire Relance Investissement Communal - MAIRIE DE SACE"
 }
 ],
-"218501112": [
+"217200674": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Relance Investissement Intercommunal - Territoires CTR",
-"annee": 2026,
-"date": "2026-03-16",
-"montant": 126000,
-"verse": 110347,
-"reste": 15653,
-"projet": "La construction d'un pôle enfance-jeunesse à l'Ile d'Elle"
-}
-],
-"218502771": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
+"aide": "Contrat Pays de la Loire 2026",
 "annee": 2025,
-"date": "2025-03-20",
-"montant": 46440,
-"verse": 46440,
+"date": "2025-05-20",
+"montant": 52757,
+"verse": 52757,
 "reste": 0,
-"projet": "PLIC :"
-}
-],
-"217201227": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-09-18",
-"montant": 34890,
-"verse": 34890,
-"reste": 0,
-"projet": "PLIC : Cheminement piétonnier/Liaison douce"
-}
-],
-"218500262": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-08",
-"montant": 40000,
-"verse": 40000,
-"reste": 0,
-"projet": "PLIC : RENOVATION ET EXTENSION DE LA BIBLIOTHEQUE ET AGENCE POSTALE"
+"projet": "l'aménagement d'un accueil périscolaire"
 }
 ],
 "218502045": [
@@ -17933,38 +18720,28 @@
 "projet": "Fonds Régional Jeunesse et Territoires - COMMUNE DE ST CHRISTOPHE DU LIGNERON"
 }
 ],
-"217200674": [
+"218502771": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2025,
-"date": "2025-05-20",
-"montant": 52757,
-"verse": 52757,
+"date": "2025-03-20",
+"montant": 46440,
+"verse": 46440,
 "reste": 0,
-"projet": "l'aménagement d'un accueil périscolaire"
+"projet": "PLIC :"
 }
 ],
-"214400905": [
+"218500262": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2025,
-"date": "2025-12-12",
-"montant": 35000,
-"verse": 35000,
+"date": "2025-12-08",
+"montant": 40000,
+"verse": 40000,
 "reste": 0,
-"projet": "Construction d'un pôle santé, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2025,
-"date": "2025-11-06",
-"montant": 32732,
-"verse": 32732,
-"reste": 0,
-"projet": "l'aménagement d'un espace jeunes à La Marne"
+"projet": "PLIC : RENOVATION ET EXTENSION DE LA BIBLIOTHEQUE ET AGENCE POSTALE"
 }
 ],
 "214401556": [
@@ -18013,96 +18790,106 @@
 "projet": "PLIC : Extension de l'école publique 'Les Petits Papiers'"
 }
 ],
-"214401374": [
+"214400905": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-06-05",
-"montant": 62934,
-"verse": 50347,
-"reste": 12587,
-"projet": "Aide à la restauration des monuments historiques - COMMUNE DE PRINQUIAU - Phase 1 :Restauration tour escalier château Escuray"
-}
-],
-"217200492": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-08-11",
-"montant": 71309,
-"verse": 71309,
-"reste": 0,
-"projet": "Restauration générale extérieure de l'église Saint-Martin - tranche ferme (nef et clocher-partie Ouest)"
-}
-],
-"218500189": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "PEEL  AAP Rénovation exemplaire",
-"annee": 2026,
-"date": "2026-06-25",
-"montant": 200000,
-"verse": 160000,
-"reste": 40000,
-"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE BEAUVOIR-SUR-MER"
-}
-],
-"218501054": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "PEEL  AAP Rénovation exemplaire",
-"annee": 2026,
-"date": "2026-10-16",
-"montant": 34990,
-"verse": 24493,
-"reste": 10497,
-"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DU GUE-DE-VELLUIRE"
-}
-],
-"214902157": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
+"aide": "Fonds d'urgence santé aux communes et intercommunalités",
 "annee": 2025,
-"date": "2025-11-17",
-"montant": 68179,
-"verse": 68179,
+"date": "2025-12-12",
+"montant": 35000,
+"verse": 35000,
 "reste": 0,
-"projet": "l'aménagement du secteur du Prieuré des Nobis de Montreuil Bellay"
+"projet": "Construction d'un pôle santé, au titre du dispositif régional Fonds d'urgence pour le maintien des professionnels de santé"
 },
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
+"aide": "Contrat Pays de la Loire 2026",
 "annee": 2025,
-"date": "2025-09-10",
-"montant": 40250,
-"verse": 40250,
+"date": "2025-11-06",
+"montant": 32732,
+"verse": 32732,
 "reste": 0,
-"projet": "Aménagements des espaces extérieurs de l'Hôtel de Ville"
+"projet": "l'aménagement d'un espace jeunes à La Marne"
+}
+],
+"218501112": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Relance Investissement Intercommunal - Territoires CTR",
+"annee": 2026,
+"date": "2026-03-16",
+"montant": 126000,
+"verse": 110347,
+"reste": 15653,
+"projet": "La construction d'un pôle enfance-jeunesse à l'Ile d'Elle"
+}
+],
+"214401085": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-10-13",
+"montant": 49086,
+"verse": 27402,
+"reste": 21684,
+"projet": "la création d'un pôle d'accueil périscolaire à Mouzillon"
+}
+],
+"214901290": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-09-29",
+"montant": 100000,
+"verse": 100000,
+"reste": 0,
+"projet": "le complexe sportif d'Eventard - Restructuration et extension"
+}
+],
+"217203736": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-04-07",
+"montant": 132114,
+"verse": 105691,
+"reste": 26423,
+"projet": "Aménagements paysagers et création de voies douces avenue de la Gare"
 },
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-11-13",
-"montant": 34348,
-"verse": 34348,
-"reste": 0,
-"projet": "Restauration de la courtine Nord 'Dovalle' phase 1/2 et sécurisation"
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-01-22",
+"montant": 113887,
+"verse": 74752,
+"reste": 39136,
+"projet": "la construction d'une Maison d'assistantes maternelles"
 }
 ],
-"218500163": [
+"214400715": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds régional de développement des communes",
+"aide": "Contrat Pays de la Loire 2026",
 "annee": 2026,
-"date": "2026-05-28",
-"montant": 50000,
-"verse": 48325,
-"reste": 1675,
-"projet": "FRDC : Renouvellement urbain d'îlot de centre bourg (commerce + logements)"
+"date": "2026-01-23",
+"montant": 192649,
+"verse": 106323,
+"reste": 86326,
+"projet": "construction d'un multi accueil"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2025,
+"date": "2025-04-29",
+"montant": 100055,
+"verse": 100055,
+"reste": 0,
+"projet": "FRCV : Acquisition et aménagement d'un local commercial en centre-bourg"
 }
 ],
 "248500563": [
@@ -18151,16 +18938,74 @@
 "projet": "FRR-CV-CB Rénovation et extension du gymnase Jacques Anquetil'"
 }
 ],
-"214401085": [
+"218500189": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
+"aide": "PEEL  AAP Rénovation exemplaire",
 "annee": 2026,
-"date": "2026-10-13",
-"montant": 49086,
-"verse": 27402,
-"reste": 21684,
-"projet": "la création d'un pôle d'accueil périscolaire à Mouzillon"
+"date": "2026-06-25",
+"montant": 200000,
+"verse": 160000,
+"reste": 40000,
+"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE BEAUVOIR-SUR-MER"
+}
+],
+"218501054": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "PEEL  AAP Rénovation exemplaire",
+"annee": 2026,
+"date": "2026-10-16",
+"montant": 34990,
+"verse": 24493,
+"reste": 10497,
+"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DU GUE-DE-VELLUIRE"
+}
+],
+"217200492": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-08-11",
+"montant": 71309,
+"verse": 71309,
+"reste": 0,
+"projet": "Restauration générale extérieure de l'église Saint-Martin - tranche ferme (nef et clocher-partie Ouest)"
+}
+],
+"214401374": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-06-05",
+"montant": 62934,
+"verse": 50347,
+"reste": 12587,
+"projet": "Aide à la restauration des monuments historiques - COMMUNE DE PRINQUIAU - Phase 1 :Restauration tour escalier château Escuray"
+}
+],
+"214903296": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 50409,
+"verse": 50409,
+"reste": 0,
+"projet": "Rénovation de la salle du Fresne (changement ouvertures et couverture)"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2026,
+"date": "2026-10-15",
+"montant": 34341,
+"verse": 26368,
+"reste": 7973,
+"projet": "Réhabilitation de deux logements et d'un commerce"
 }
 ],
 "217201979": [
@@ -18175,18 +19020,6 @@
 "projet": "Jardin pédagogique"
 }
 ],
-"214901290": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-09-29",
-"montant": 100000,
-"verse": 100000,
-"reste": 0,
-"projet": "le complexe sportif d'Eventard - Restructuration et extension"
-}
-],
 "214903783": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -18199,292 +19032,16 @@
 "projet": "PLIC : Revitalisation du centre-bourg : requalification des espaces publics Place centrale Auguste Harrault et Avenue des Deux Soeurs"
 }
 ],
-"217203736": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-04-07",
-"montant": 132114,
-"verse": 105691,
-"reste": 26423,
-"projet": "Aménagements paysagers et création de voies douces avenue de la Gare"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-01-22",
-"montant": 113887,
-"verse": 74752,
-"reste": 39136,
-"projet": "la construction d'une Maison d'assistantes maternelles"
-}
-],
-"214400715": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-01-23",
-"montant": 192649,
-"verse": 106323,
-"reste": 86326,
-"projet": "construction d'un multi accueil"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2025,
-"date": "2025-04-29",
-"montant": 100055,
-"verse": 100055,
-"reste": 0,
-"projet": "FRCV : Acquisition et aménagement d'un local commercial en centre-bourg"
-}
-],
-"215302191": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "PIE - Projets EnR",
-"annee": 2025,
-"date": "2025-11-06",
-"montant": 64598,
-"verse": 64598,
-"reste": 0,
-"projet": "Appel à projets 2022 Energies Renouvelables et Réseaux - COMMUNE DE SAINT GEORGES BUTTAVENT"
-}
-],
-"215302233": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de La Loire Relance Investissement Communal",
-"annee": 2026,
-"date": "2026-02-05",
-"montant": 24414,
-"verse": 24414,
-"reste": 0,
-"projet": "PLRIC : Travaux de mise en accessibilité et de rénovation énergétique de divers bâtiments communaux"
-}
-],
-"215301862": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds régional de développement des communes",
-"annee": 2026,
-"date": "2026-02-20",
-"montant": 50000,
-"verse": 25000,
-"reste": 25000,
-"projet": "FRDC : Construction d'un bâtiment pour accueillir des logements et services"
-}
-],
-"217201466": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-04-10",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : Aménagement d'équipements sportifs de proximité et d'un parc urbain paysager en coeur de village"
-}
-],
-"200054559": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2026,
-"date": "2026-10-16",
-"montant": 150000,
-"verse": 136588,
-"reste": 13412,
-"projet": "FRCV : Extension de l'accueil et du Hall d'exposition de l'Abbaye"
-}
-],
-"217201219": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-06-18",
-"montant": 23564,
-"verse": 23564,
-"reste": 0,
-"projet": "PLIC : Renaturation des allées et du parking du cimetière"
-}
-],
-"214402059": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-04-10",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : MONT JUILLET : EXTENSION D'UNE LONGERE en ESPACE de RESTAURATION"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2025,
-"date": "2025-03-20",
-"montant": 81492,
-"verse": 81492,
-"reste": 0,
-"projet": "la création d'un espace de coworking"
-}
-],
-"214401242": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-07-16",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : Réhabilitation d'un bâtiment et création d'une salle multi-usage"
-}
-],
-"218501179": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-11-05",
-"montant": 50000,
-"verse": 49495,
-"reste": 505,
-"projet": "PLIC : Requalification et mobilité du quartier du Bournais et de la rue du 8 mai"
-}
-],
-"248500415": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-10-13",
-"montant": 271950,
-"verse": 271950,
-"reste": 0,
-"projet": "acquisitions foncières pour l'extension de ZAE communautaires"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds d'urgence santé aux communes et intercommunalités",
-"annee": 2026,
-"date": "2026-04-15",
-"montant": 50000,
-"verse": 35000,
-"reste": 15000,
-"projet": "Extension du pôle santé de Bazoges-en-Pareds, au titre du fond d'urgence pour le maintien des professionnels de santé"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Soutien à linvestissement de maisons de santé pluriprofessionnelles",
-"annee": 2026,
-"date": "2026-10-16",
-"montant": 50000,
-"verse": 35000,
-"reste": 15000,
-"projet": "Extension du pôle santé de la Chataigneraie, au titre du dispositif régional aide régionale en faveur des maisons de santé pluriprofessionnelles"
-}
-],
-"200064566": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
-"annee": 2026,
-"date": "2026-05-11",
-"montant": 187852,
-"verse": 187852,
-"reste": 0,
-"projet": "Financement pour la desserte en mode actif de la gare de Morannes"
-}
-],
-"214401168": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Bätiments publics",
-"annee": 2026,
-"date": "2026-08-06",
-"montant": 35450,
-"verse": 24815,
-"reste": 10635,
-"projet": "Rénovation de la salle polyvalente Jean Cutullic - 33 boulevard Dumesnildot à PAIMBOEUF"
-}
-],
-"217201342": [
+"218501351": [
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-06-17",
-"montant": 44699,
-"verse": 44699,
-"reste": 0,
-"projet": "Diagnostic et restauration des décors peints de la chapelle Sainte-Cécile"
-}
-],
-"214901126": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2026,
-"date": "2026-02-05",
-"montant": 51433,
-"verse": 51433,
-"reste": 0,
-"projet": "Travaux de modernisation de la mairie et de son bâtiment annexe"
-}
-],
-"217203173": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2026,
-"date": "2026-04-02",
-"montant": 99301,
-"verse": 99301,
-"reste": 0,
-"projet": "travaux de restauration de la Chapelle Notre Dame de Toutes Aides"
-}
-],
-"218500254": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2026,
-"date": "2026-09-18",
-"montant": 68417,
-"verse": 47892,
-"reste": 20525,
-"projet": "travaux de restauration de l'église Notre Dame de l'Assomption (réfection des enduits extérieurs)"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2026,
-"date": "2026-09-18",
-"montant": 58920,
-"verse": 41244,
-"reste": 17676,
-"projet": "restauration de la toiture de l'église Notre Dame de l'Assomption"
-}
-],
-"200057677": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
 "annee": 2025,
-"date": "2025-09-23",
-"montant": 90000,
-"verse": 90000,
+"date": "2025-05-22",
+"montant": 80000,
+"verse": 80000,
 "reste": 0,
-"projet": "Aménagements cyclables pour améliorer l'accès au point d'arrêt routier structurant PEMU de Fontenay-le-Comte depuis Doix-lès-Fontaines"
+"projet": "la restauration de l'Eglise Saint-Sauveur de Mareuil-sur-Lay-Dissais (phase 3 - tranche optionnelle 1"
 }
 ],
 "218502979": [
@@ -18531,38 +19088,16 @@
 "projet": "Rénovation d'un logement communal 9 bis place de la Mairie à Juvardeil"
 }
 ],
-"218501351": [
+"200057677": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
+"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
 "annee": 2025,
-"date": "2025-05-22",
-"montant": 80000,
-"verse": 80000,
+"date": "2025-09-23",
+"montant": 90000,
+"verse": 90000,
 "reste": 0,
-"projet": "la restauration de l'Eglise Saint-Sauveur de Mareuil-sur-Lay-Dissais (phase 3 - tranche optionnelle 1"
-}
-],
-"218503050": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-03-14",
-"montant": 48261,
-"verse": 48261,
-"reste": 0,
-"projet": "la restauration (tranche 1) du clocher de l'église Notre-Dame-de-l'Assomption à Vouvant"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2025,
-"date": "2025-12-17",
-"montant": 45660,
-"verse": 45660,
-"reste": 0,
-"projet": "Aménagement de la rue de Lusignan et des espaces voisins"
+"projet": "Aménagements cyclables pour améliorer l'accès au point d'arrêt routier structurant PEMU de Fontenay-le-Comte depuis Doix-lès-Fontaines"
 }
 ],
 "215301573": [
@@ -18599,52 +19134,6 @@
 "projet": "Construction d'une maison de santé, au titre du dispositif régional aide régionale en faveur des maisons de santé pluriprofessionnelles"
 }
 ],
-"214402216": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Fonds Régional Jeunesse et Territoires",
-"annee": 2026,
-"date": "2026-03-16",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "Fonds régional Jeunesse et Territoire - Construction d'un restaurant scolaire"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-06-24",
-"montant": 43781,
-"verse": 43781,
-"reste": 0,
-"projet": "La réfection de la toiture de l'église"
-}
-],
-"214401457": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-08-28",
-"montant": 28000,
-"verse": 28000,
-"reste": 0,
-"projet": "La construction d'une salle de raquettes"
-}
-],
-"214903387": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat de Développement Métropolitain (CDM)",
-"annee": 2025,
-"date": "2025-01-28",
-"montant": 24332,
-"verse": 24332,
-"reste": 0,
-"projet": "La rénovation et l'extension de l'espace culturel du Tilleul"
-}
-],
 "200054229": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -18679,16 +19168,50 @@
 "projet": "Fonds école : Extension et rénovation de l'école Robert Tatin"
 }
 ],
-"214401788": [
+"214402216": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2025,
-"date": "2025-12-19",
-"montant": 41493,
-"verse": 41493,
+"aide": "Fonds Régional Jeunesse et Territoires",
+"annee": 2026,
+"date": "2026-03-16",
+"montant": 50000,
+"verse": 50000,
 "reste": 0,
-"projet": "la mise en place d'un éclairage LED pour le terrain de football à Saint-Mars-de-Coutais"
+"projet": "Fonds régional Jeunesse et Territoire - Construction d'un restaurant scolaire"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-06-24",
+"montant": 43781,
+"verse": 43781,
+"reste": 0,
+"projet": "La réfection de la toiture de l'église"
+}
+],
+"214903387": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat de Développement Métropolitain (CDM)",
+"annee": 2025,
+"date": "2025-01-28",
+"montant": 24332,
+"verse": 24332,
+"reste": 0,
+"projet": "La rénovation et l'extension de l'espace culturel du Tilleul"
+}
+],
+"214401457": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-08-28",
+"montant": 28000,
+"verse": 28000,
+"reste": 0,
+"projet": "La construction d'une salle de raquettes"
 }
 ],
 "217202316": [
@@ -18703,18 +19226,6 @@
 "projet": "FRCV : Rénovation énergétique, restructuration et extension d'un équipement sportif"
 }
 ],
-"218500155": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-18",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC :"
-}
-],
 "214401697": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -18725,6 +19236,18 @@
 "verse": 49086,
 "reste": 0,
 "projet": "le réaménagement et restructuration du Camping du chêne"
+}
+],
+"218500155": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-12-18",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC :"
 }
 ],
 "215300153": [
@@ -18775,16 +19298,236 @@
 "projet": "PLIC : Création d'une voie piétonne liant le bourg aux deux lotissements"
 }
 ],
-"218502961": [
+"214401788": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "PEEL  AAP Rénovation exemplaire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2025,
+"date": "2025-12-19",
+"montant": 41493,
+"verse": 41493,
+"reste": 0,
+"projet": "la mise en place d'un éclairage LED pour le terrain de football à Saint-Mars-de-Coutais"
+}
+],
+"217201342": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
 "annee": 2026,
-"date": "2026-08-14",
-"montant": 69900,
-"verse": 38915,
-"reste": 30985,
-"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE TREIZE-VENTS"
+"date": "2026-06-17",
+"montant": 44699,
+"verse": 44699,
+"reste": 0,
+"projet": "Diagnostic et restauration des décors peints de la chapelle Sainte-Cécile"
+}
+],
+"214401168": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Bätiments publics",
+"annee": 2026,
+"date": "2026-08-06",
+"montant": 35450,
+"verse": 24815,
+"reste": 10635,
+"projet": "Rénovation de la salle polyvalente Jean Cutullic - 33 boulevard Dumesnildot à PAIMBOEUF"
+}
+],
+"200064566": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Amélioration de l'accès au réseau et réhabilitation de Bâtiment Fermé",
+"annee": 2026,
+"date": "2026-05-11",
+"montant": 187852,
+"verse": 187852,
+"reste": 0,
+"projet": "Financement pour la desserte en mode actif de la gare de Morannes"
+}
+],
+"217203173": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2026,
+"date": "2026-04-02",
+"montant": 99301,
+"verse": 99301,
+"reste": 0,
+"projet": "travaux de restauration de la Chapelle Notre Dame de Toutes Aides"
+}
+],
+"218500254": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2026,
+"date": "2026-09-18",
+"montant": 68417,
+"verse": 47892,
+"reste": 20525,
+"projet": "travaux de restauration de l'église Notre Dame de l'Assomption (réfection des enduits extérieurs)"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2026,
+"date": "2026-09-18",
+"montant": 58920,
+"verse": 41244,
+"reste": 17676,
+"projet": "restauration de la toiture de l'église Notre Dame de l'Assomption"
+}
+],
+"214901126": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2026,
+"date": "2026-02-05",
+"montant": 51433,
+"verse": 51433,
+"reste": 0,
+"projet": "Travaux de modernisation de la mairie et de son bâtiment annexe"
+}
+],
+"248500415": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-10-13",
+"montant": 271950,
+"verse": 271950,
+"reste": 0,
+"projet": "acquisitions foncières pour l'extension de ZAE communautaires"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds d'urgence santé aux communes et intercommunalités",
+"annee": 2026,
+"date": "2026-04-15",
+"montant": 50000,
+"verse": 35000,
+"reste": 15000,
+"projet": "Extension du pôle santé de Bazoges-en-Pareds, au titre du fond d'urgence pour le maintien des professionnels de santé"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Soutien à linvestissement de maisons de santé pluriprofessionnelles",
+"annee": 2026,
+"date": "2026-10-16",
+"montant": 50000,
+"verse": 35000,
+"reste": 15000,
+"projet": "Extension du pôle santé de la Chataigneraie, au titre du dispositif régional aide régionale en faveur des maisons de santé pluriprofessionnelles"
+}
+],
+"215301862": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds régional de développement des communes",
+"annee": 2026,
+"date": "2026-02-20",
+"montant": 50000,
+"verse": 25000,
+"reste": 25000,
+"projet": "FRDC : Construction d'un bâtiment pour accueillir des logements et services"
+}
+],
+"215302233": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de La Loire Relance Investissement Communal",
+"annee": 2026,
+"date": "2026-02-05",
+"montant": 24414,
+"verse": 24414,
+"reste": 0,
+"projet": "PLRIC : Travaux de mise en accessibilité et de rénovation énergétique de divers bâtiments communaux"
+}
+],
+"217201466": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-04-10",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : Aménagement d'équipements sportifs de proximité et d'un parc urbain paysager en coeur de village"
+}
+],
+"200054559": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2026,
+"date": "2026-10-16",
+"montant": 150000,
+"verse": 136588,
+"reste": 13412,
+"projet": "FRCV : Extension de l'accueil et du Hall d'exposition de l'Abbaye"
+}
+],
+"214401242": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-07-16",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : Réhabilitation d'un bâtiment et création d'une salle multi-usage"
+}
+],
+"217201219": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-06-18",
+"montant": 23564,
+"verse": 23564,
+"reste": 0,
+"projet": "PLIC : Renaturation des allées et du parking du cimetière"
+}
+],
+"214402059": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-04-10",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : MONT JUILLET : EXTENSION D'UNE LONGERE en ESPACE de RESTAURATION"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2025,
+"date": "2025-03-20",
+"montant": 81492,
+"verse": 81492,
+"reste": 0,
+"projet": "la création d'un espace de coworking"
+}
+],
+"218501179": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-11-05",
+"montant": 50000,
+"verse": 49495,
+"reste": 505,
+"projet": "PLIC : Requalification et mobilité du quartier du Bournais et de la rue du 8 mai"
 }
 ],
 "217200401": [
@@ -18815,10 +19558,10 @@
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-11-17",
-"montant": 50000,
-"verse": 50000,
+"annee": 2026,
+"date": "2026-11-25",
+"montant": 100000,
+"verse": 100000,
 "reste": 0,
 "projet": "Restauration de l'Eglise Saint-Pierre de Thiré - Phase III"
 },
@@ -18833,18 +19576,6 @@
 "projet": "restauration des parties basse de l'église Saint-Pierre - Phase 2, de Thiré"
 }
 ],
-"218500940": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2025,
-"date": "2025-08-22",
-"montant": 35120,
-"verse": 35120,
-"reste": 0,
-"projet": "Travaux de renforcement de la voie de contournement du centre bourg pour la préservation du cœur de bourg"
-}
-],
 "217203330": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -18855,6 +19586,18 @@
 "verse": 94316,
 "reste": 0,
 "projet": "Restauration des toitures de l'Eglise Saint-Martin de Semur-en-Vallon, au titre des édifices religieux non protégés"
+}
+],
+"218500940": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "petites cités de caractères",
+"annee": 2025,
+"date": "2025-08-22",
+"montant": 35120,
+"verse": 35120,
+"reste": 0,
+"projet": "Travaux de renforcement de la voie de contournement du centre bourg pour la préservation du cœur de bourg"
 }
 ],
 "214901407": [
@@ -18869,38 +19612,6 @@
 "projet": "l'aménagement d'aires de stationnement autour de l'Abbaye royale de Fontevraud"
 }
 ],
-"215301078": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-01-30",
-"montant": 217800,
-"verse": 174240,
-"reste": 43560,
-"projet": "Aménagement du camping de Brilhault"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-04-28",
-"montant": 43530,
-"verse": 43530,
-"reste": 0,
-"projet": "La réfection de l'église de Gorron"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Logements locatifs communaux",
-"annee": 2025,
-"date": "2025-09-24",
-"montant": 38079,
-"verse": 38079,
-"reste": 0,
-"projet": "la réhabilitation d'un immeuble collectif - Rue du Maine à Gorron"
-}
-],
 "218500981": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -18913,84 +19624,28 @@
 "projet": "FRDC : Acquisition de la résidence des Grands chênes et travaux"
 }
 ],
-"200059475": [
+"218502961": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
-"annee": 2025,
-"date": "2025-11-03",
-"montant": 150000,
-"verse": 150000,
-"reste": 0,
-"projet": "FRCV : Rénovation thermique de la salle de Loisirs de Vihiers (commune déléguée de Lys Haut Layon)"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2025,
-"date": "2025-03-21",
-"montant": 58300,
-"verse": 58300,
-"reste": 0,
-"projet": "Fonds reconquête - Lys-Haut-Layon - Ecole et réhabilitation du presbytère en accueil périscolaire"
-}
-],
-"215301813": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2025,
-"date": "2025-08-28",
-"montant": 110399,
-"verse": 110399,
-"reste": 0,
-"projet": "Rénovation énergétique du bâtiment abritant le centre d'art contemporain de Pontmain"
-}
-],
-"218502326": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-03-20",
-"montant": 30561,
-"verse": 30561,
-"reste": 0,
-"projet": "PLIC : Construction d'un restaurant scolaire"
-}
-],
-"217201805": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
+"aide": "PEEL  AAP Rénovation exemplaire",
 "annee": 2026,
-"date": "2026-06-24",
-"montant": 45000,
-"verse": 45000,
-"reste": 0,
-"projet": "Renaturation de la cour d'école Paul Fort"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2025,
-"date": "2025-09-12",
-"montant": 32119,
-"verse": 32119,
-"reste": 0,
-"projet": "la construction d'un marché aux bestiaux"
+"date": "2026-08-14",
+"montant": 69900,
+"verse": 38915,
+"reste": 30985,
+"projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE TREIZE-VENTS"
 }
 ],
-"215300641": [
+"218501435": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-01",
-"montant": 25022,
-"verse": 25022,
-"reste": 0,
-"projet": "PLIC : Rénovation de la supérette"
+"aide": "Fonds régional de développement des communes",
+"annee": 2026,
+"date": "2026-09-30",
+"montant": 47335,
+"verse": 23668,
+"reste": 23668,
+"projet": "FRDC : Aménagement immobilier d'une maison multi-services"
 }
 ],
 "217203603": [
@@ -19027,16 +19682,26 @@
 "projet": "Plan d'urgence Arjowiggins_Investissement touristique"
 }
 ],
-"218501435": [
+"217200849": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds régional de développement des communes",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2026,
-"date": "2026-09-30",
-"montant": 47335,
-"verse": 23668,
-"reste": 23668,
-"projet": "FRDC : Aménagement immobilier d'une maison multi-services"
+"date": "2026-08-28",
+"montant": 50000,
+"verse": 50000,
+"reste": 0,
+"projet": "PLIC : Rénovation de la salle des fêtes"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-11-24",
+"montant": 35000,
+"verse": 32478,
+"reste": 2522,
+"projet": "théâtre de verdure espaces culturels et sportifs"
 }
 ],
 "214401523": [
@@ -19075,6 +19740,118 @@
 "projet": "Rénovation et extension des vestiaires du complexe sportif de l'Ormeau"
 }
 ],
+"215301078": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-01-30",
+"montant": 217800,
+"verse": 174240,
+"reste": 43560,
+"projet": "Aménagement du camping de Brilhault"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-04-28",
+"montant": 43530,
+"verse": 43530,
+"reste": 0,
+"projet": "La réfection de l'église de Gorron"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Logements locatifs communaux",
+"annee": 2025,
+"date": "2025-09-24",
+"montant": 38079,
+"verse": 38079,
+"reste": 0,
+"projet": "la réhabilitation d'un immeuble collectif - Rue du Maine à Gorron"
+}
+],
+"215301813": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2025,
+"date": "2025-08-28",
+"montant": 110399,
+"verse": 110399,
+"reste": 0,
+"projet": "Rénovation énergétique du bâtiment abritant le centre d'art contemporain de Pontmain"
+}
+],
+"200059475": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds de revitalisation des centres villes en Pays de la Loire",
+"annee": 2025,
+"date": "2025-11-03",
+"montant": 150000,
+"verse": 150000,
+"reste": 0,
+"projet": "FRCV : Rénovation thermique de la salle de Loisirs de Vihiers (commune déléguée de Lys Haut Layon)"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2025,
+"date": "2025-03-21",
+"montant": 58300,
+"verse": 58300,
+"reste": 0,
+"projet": "Fonds reconquête - Lys-Haut-Layon - Ecole et réhabilitation du presbytère en accueil périscolaire"
+}
+],
+"217201805": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-06-24",
+"montant": 45000,
+"verse": 45000,
+"reste": 0,
+"projet": "Renaturation de la cour d'école Paul Fort"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2025,
+"date": "2025-09-12",
+"montant": 32119,
+"verse": 32119,
+"reste": 0,
+"projet": "la construction d'un marché aux bestiaux"
+}
+],
+"215300641": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-12-01",
+"montant": 25022,
+"verse": 25022,
+"reste": 0,
+"projet": "PLIC : Rénovation de la supérette"
+}
+],
+"218502326": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-03-20",
+"montant": 30561,
+"verse": 30561,
+"reste": 0,
+"projet": "PLIC : Construction d'un restaurant scolaire"
+}
+],
 "215301888": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19085,6 +19862,30 @@
 "verse": 66625,
 "reste": 66625,
 "projet": "Appel à projets 2022 Energies Renouvelables et Réseaux - COMMUNE DE RENAZE"
+}
+],
+"218502466": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-09-25",
+"montant": 50000,
+"verse": 40000,
+"reste": 10000,
+"projet": "PLIC : REHABILITATION DES SALLES DE SPORTS ET CONSTUCTION DE VESTIAIRES"
+}
+],
+"218500387": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-02-20",
+"montant": 45216,
+"verse": 45155,
+"reste": 61,
+"projet": "PLIC :"
 }
 ],
 "200056034": [
@@ -19111,6 +19912,18 @@
 "projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE SAINT-PHILBERT-DE-BOUAINE"
 }
 ],
+"215300740": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "430 - Logements locatifs communaux",
+"annee": 2025,
+"date": "2025-03-24",
+"montant": 53550,
+"verse": 53550,
+"reste": 0,
+"projet": "Rénovation de logements locatifs communaux résidence du Clos Renard, résidence des Marronniers, rue principale et rue d'Hollenbach, à Contest"
+}
+],
 "215300401": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19133,16 +19946,40 @@
 "projet": "Rénovation de 8 logements locatifs communaux - Impasse Bellevue à BOURGON"
 }
 ],
-"215300740": [
+"217203702": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "430 - Logements locatifs communaux",
+"aide": "Edifices religieux non protégés",
 "annee": 2025,
-"date": "2025-03-24",
-"montant": 53550,
-"verse": 53550,
+"date": "2025-09-12",
+"montant": 92058,
+"verse": 92058,
 "reste": 0,
-"projet": "Rénovation de logements locatifs communaux résidence du Clos Renard, résidence des Marronniers, rue principale et rue d'Hollenbach, à Contest"
+"projet": "Restauration de la flèche du clocher de l'église Saint-Médard"
+}
+],
+"200099489": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2025,
+"date": "2025-04-25",
+"montant": 89754,
+"verse": 89754,
+"reste": 0,
+"projet": "restauration de l'église Saint Hilaire (phase 2)"
+}
+],
+"214401648": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Edifices religieux non protégés",
+"annee": 2025,
+"date": "2025-08-21",
+"montant": 78461,
+"verse": 78461,
+"reste": 0,
+"projet": "travaux de réfection de l'église tranche n°1 : réfection de la structure (choeur et sacristies)"
 }
 ],
 "218501344": [
@@ -19187,42 +20024,6 @@
 "verse": 48600,
 "reste": 0,
 "projet": "Restauration du mur d'enceinte de la mairie et d'un bâtiment communal, liaison piétonne pl.Henri IV et rue des Juifs, mobilier urbain, éclairage public - commun"
-}
-],
-"200099489": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-04-25",
-"montant": 89754,
-"verse": 89754,
-"reste": 0,
-"projet": "restauration de l'église Saint Hilaire (phase 2)"
-}
-],
-"217203702": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-09-12",
-"montant": 92058,
-"verse": 92058,
-"reste": 0,
-"projet": "Restauration de la flèche du clocher de l'église Saint-Médard"
-}
-],
-"214401648": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Edifices religieux non protégés",
-"annee": 2025,
-"date": "2025-08-21",
-"montant": 78461,
-"verse": 78461,
-"reste": 0,
-"projet": "travaux de réfection de l'église tranche n°1 : réfection de la structure (choeur et sacristies)"
 }
 ],
 "215302381": [
@@ -19273,18 +20074,6 @@
 "projet": "PLIC : Soutien d'un commerce alimentaire spécialisé  boulangerie pâtisserie"
 }
 ],
-"217201458": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-09-11",
-"montant": 42400,
-"verse": 42400,
-"reste": 0,
-"projet": "PLIC : Création de liaison douce"
-}
-],
 "215301086": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19321,28 +20110,28 @@
 "projet": "PLIC : Rénovation et extension du restaurant le Saint Mathurin"
 }
 ],
-"218502466": [
+"217201458": [
 {
 "dispositif": "Région Pays de la Loire",
 "aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-09-25",
-"montant": 50000,
-"verse": 40000,
-"reste": 10000,
-"projet": "PLIC : REHABILITATION DES SALLES DE SPORTS ET CONSTUCTION DE VESTIAIRES"
+"annee": 2025,
+"date": "2025-09-11",
+"montant": 42400,
+"verse": 42400,
+"reste": 0,
+"projet": "PLIC : Création de liaison douce"
 }
 ],
-"218500387": [
+"215300088": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
+"aide": "430 - Bätiments publics",
 "annee": 2026,
-"date": "2026-02-20",
-"montant": 45216,
-"verse": 45155,
-"reste": 61,
-"projet": "PLIC :"
+"date": "2026-08-24",
+"montant": 100000,
+"verse": 30000,
+"reste": 70000,
+"projet": "Rénovation de la salle polyvalente - rue des Loisirs à ARON"
 }
 ],
 "214902538": [
@@ -19367,30 +20156,6 @@
 "projet": "Enfouissement des réseaux aériens de la rue Notre Dame et remplacement des menuiseries de la partie basse de la Mairie"
 }
 ],
-"215300088": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Bätiments publics",
-"annee": 2026,
-"date": "2026-08-24",
-"montant": 100000,
-"verse": 30000,
-"reste": 70000,
-"projet": "Rénovation de la salle polyvalente - rue des Loisirs à ARON"
-}
-],
-"214903296": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "petites cités de caractères",
-"annee": 2026,
-"date": "2026-10-15",
-"montant": 34341,
-"verse": 26368,
-"reste": 7973,
-"projet": "Réhabilitation de deux logements et d'un commerce"
-}
-],
 "214401259": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19403,6 +20168,18 @@
 "projet": "Aménagement paysager du parking de la Conserverie"
 }
 ],
+"217203769": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2026,
+"date": "2026-04-07",
+"montant": 50000,
+"verse": 34621,
+"reste": 15379,
+"projet": "PLIC : Extension et rénovation de l'Accueil de Loisirs sans Hébergement La Becquée"
+}
+],
 "214401101": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19413,6 +20190,28 @@
 "verse": 58362,
 "reste": 0,
 "projet": "Appel à projets rénovations exemplaires des bâtiments - COMMUNE DE NORT-SUR-ERDRE"
+}
+],
+"215300427": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2026,
+"date": "2026-11-03",
+"montant": 58816,
+"verse": 58816,
+"reste": 0,
+"projet": "la restauration intérieure de l'église Notre-Dame de l'Assomption de Brécé"
+},
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "monuments historiques protégés",
+"annee": 2025,
+"date": "2025-02-20",
+"montant": 36166,
+"verse": 36166,
+"reste": 0,
+"projet": "Restauration extérieure des transepts, nef et partie basse du clocher de l'église Notre Dame de l'Assomption (tranche optionnelle 1), à Brécé"
 }
 ],
 "218501260": [
@@ -19439,28 +20238,6 @@
 "projet": "première phase de travaux de mise aux normes au droit des arrêts du réseau régional de transport"
 }
 ],
-"215300427": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2026,
-"date": "2026-11-03",
-"montant": 58816,
-"verse": 58816,
-"reste": 0,
-"projet": "la restauration intérieure de l'église Notre-Dame de l'Assomption de Brécé"
-},
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "monuments historiques protégés",
-"annee": 2025,
-"date": "2025-02-20",
-"montant": 36166,
-"verse": 36166,
-"reste": 0,
-"projet": "Restauration extérieure des transepts, nef et partie basse du clocher de l'église Notre Dame de l'Assomption (tranche optionnelle 1), à Brécé"
-}
-],
 "214902199": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19471,42 +20248,6 @@
 "verse": 72567,
 "reste": 0,
 "projet": "Aménagement de la place des diligences et de ses principaux accès (tranche 5)"
-}
-],
-"215302357": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-09-09",
-"montant": 25586,
-"verse": 25586,
-"reste": 0,
-"projet": "PLIC : Création d'un parking végétalisé"
-}
-],
-"217203769": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-04-07",
-"montant": 50000,
-"verse": 34621,
-"reste": 15379,
-"projet": "PLIC : Extension et rénovation de l'Accueil de Loisirs sans Hébergement La Becquée"
-}
-],
-"217200849": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2026,
-"date": "2026-08-28",
-"montant": 50000,
-"verse": 50000,
-"reste": 0,
-"projet": "PLIC : Rénovation de la salle des fêtes"
 }
 ],
 "200082550": [
@@ -19533,16 +20274,64 @@
 "projet": "création d'une Maison d'assistantes maternelles"
 }
 ],
-"218501203": [
+"215302357": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Fonds régional de développement des communes",
+"aide": "Pays de la Loire Investissement Communal",
 "annee": 2025,
-"date": "2025-11-12",
-"montant": 36638,
-"verse": 36638,
+"date": "2025-09-09",
+"montant": 25586,
+"verse": 25586,
 "reste": 0,
-"projet": "Pacte pour la ruralité - COMMUNE DE LANDEVIEILLE"
+"projet": "PLIC : Création d'un parking végétalisé"
+}
+],
+"218501724": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-10-19",
+"montant": 50000,
+"verse": 27178,
+"reste": 22822,
+"projet": "végétalisation de la cour de l'école et des abords de la Minoterie"
+}
+],
+"217202753": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrat Pays de la Loire 2026",
+"annee": 2026,
+"date": "2026-01-30",
+"montant": 41810,
+"verse": 41810,
+"reste": 0,
+"projet": "réhabilitation d'une ancienne salle en deux cellules commerciales"
+}
+],
+"215301821": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
+"annee": 2026,
+"date": "2026-11-12",
+"montant": 141410,
+"verse": 70705,
+"reste": 70705,
+"projet": "Fonds reconquête - Port-Brillet - Achat et déconstruction de l'ancienne poste et le déplacement de la médiathèque"
+}
+],
+"218500122": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de La Loire Relance Investissement Communal",
+"annee": 2025,
+"date": "2025-12-18",
+"montant": 36227,
+"verse": 36227,
+"reste": 0,
+"projet": "PLRIC : Projet de requalification des espaces publics du centre-bourg (secteur 1)"
 }
 ],
 "217203819": [
@@ -19555,6 +20344,18 @@
 "verse": 40000,
 "reste": 0,
 "projet": "PLIC : Transfert d'un commerce épicerie bar tabac restaurant en centre bourg"
+}
+],
+"215301102": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Pays de la Loire Investissement Communal",
+"annee": 2025,
+"date": "2025-12-08",
+"montant": 40000,
+"verse": 40000,
+"reste": 0,
+"projet": "PLIC : Construction d'un restaurant"
 }
 ],
 "217201110": [
@@ -19581,18 +20382,6 @@
 "projet": "Rénovation et modernisation de la cuisine centrale de Montaudin"
 }
 ],
-"215301102": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de la Loire Investissement Communal",
-"annee": 2025,
-"date": "2025-12-08",
-"montant": 40000,
-"verse": 40000,
-"reste": 0,
-"projet": "PLIC : Construction d'un restaurant"
-}
-],
 "214400442": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19603,18 +20392,6 @@
 "verse": 52513,
 "reste": 0,
 "projet": "Création d'une maison des assistantes maternelles"
-}
-],
-"200059582": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "430 - Bätiments publics",
-"annee": 2025,
-"date": "2025-05-27",
-"montant": 32165,
-"verse": 32165,
-"reste": 0,
-"projet": "la rénovation de la salle des sports - rue du Parc à La Pouëze"
 }
 ],
 "218500593": [
@@ -19639,54 +20416,6 @@
 "projet": "travaux de confortement des charpentes (croisés et nef), la réfection couverture du bas côté Nord, la restauration façades et voutes du bas côté Nord de  l'égli"
 }
 ],
-"214401275": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Soutien à linvestissement de maisons de santé pluriprofessionnelles",
-"annee": 2025,
-"date": "2025-10-31",
-"montant": 35000,
-"verse": 35000,
-"reste": 0,
-"projet": "Extension du pôle santé de La Planche, au titre du dispositif régional aide régionale en faveur des maisons de santé pluriprofessionnelles"
-}
-],
-"215302431": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
-"annee": 2025,
-"date": "2025-01-24",
-"montant": 24548,
-"verse": 24548,
-"reste": 0,
-"projet": "La construction d'un pôle commerces, phase 2"
-}
-],
-"218500122": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Pays de La Loire Relance Investissement Communal",
-"annee": 2025,
-"date": "2025-12-18",
-"montant": 36227,
-"verse": 36227,
-"reste": 0,
-"projet": "PLRIC : Projet de requalification des espaces publics du centre-bourg (secteur 1)"
-}
-],
-"215301821": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Revital.centres bourgs-Fonds rég.reconquête centre ville, ville moyennes,bourg",
-"annee": 2026,
-"date": "2026-11-12",
-"montant": 141410,
-"verse": 70705,
-"reste": 70705,
-"projet": "Fonds reconquête - Port-Brillet - Achat et déconstruction de l'ancienne poste et le déplacement de la médiathèque"
-}
-],
 "218502938": [
 {
 "dispositif": "Région Pays de la Loire",
@@ -19699,40 +20428,52 @@
 "projet": "PLIC : CONSTRUCTION D'UNE SALLE DE SPORT ET DOJO"
 }
 ],
-"214400327": [
+"200059582": [
 {
 "dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-07-15",
-"montant": 49086,
-"verse": 47560,
-"reste": 1526,
-"projet": "Reconstruction des vestiaires de football"
-}
-],
-"218501724": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-10-19",
-"montant": 50000,
-"verse": 27178,
-"reste": 22822,
-"projet": "végétalisation de la cour de l'école et des abords de la Minoterie"
-}
-],
-"217202753": [
-{
-"dispositif": "Région Pays de la Loire",
-"aide": "Contrat Pays de la Loire 2026",
-"annee": 2026,
-"date": "2026-01-30",
-"montant": 41810,
-"verse": 41810,
+"aide": "430 - Bätiments publics",
+"annee": 2025,
+"date": "2025-05-27",
+"montant": 32165,
+"verse": 32165,
 "reste": 0,
-"projet": "réhabilitation d'une ancienne salle en deux cellules commerciales"
+"projet": "la rénovation de la salle des sports - rue du Parc à La Pouëze"
+}
+],
+"214401275": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Soutien à linvestissement de maisons de santé pluriprofessionnelles",
+"annee": 2025,
+"date": "2025-10-31",
+"montant": 35000,
+"verse": 35000,
+"reste": 0,
+"projet": "Extension du pôle santé de La Planche, au titre du dispositif régional aide régionale en faveur des maisons de santé pluriprofessionnelles"
+}
+],
+"218501203": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Fonds régional de développement des communes",
+"annee": 2025,
+"date": "2025-11-12",
+"montant": 36638,
+"verse": 36638,
+"reste": 0,
+"projet": "Pacte pour la ruralité - COMMUNE DE LANDEVIEILLE"
+}
+],
+"215302431": [
+{
+"dispositif": "Région Pays de la Loire",
+"aide": "Contrats Territoires - Région 2020 (CTR 2020)",
+"annee": 2025,
+"date": "2025-01-24",
+"montant": 24548,
+"verse": 24548,
+"reste": 0,
+"projet": "La construction d'un pôle commerces, phase 2"
 }
 ]
 }
