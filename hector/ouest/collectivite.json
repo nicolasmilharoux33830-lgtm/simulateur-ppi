@@ -172,5 +172,41 @@
 "dept": "50",
 "url": "https://collectivite.fr/saint-andre-de-bohon-50500",
 "n_docs": 1
+},
+"216100156": {
+"nom": "Aunou-sur-Orne",
+"dept": "61",
+"url": "https://collectivite.fr/aunou-sur-orne-61500",
+"n_docs": 2
+},
+"216103945": {
+"nom": "Saint-Germain-de-la-Coudre",
+"dept": "61",
+"url": "https://collectivite.fr/saint-germain-de-la-coudre-61130",
+"n_docs": 1
+},
+"217200401": {
+"nom": "La Bosse",
+"dept": "72",
+"url": "https://collectivite.fr/la-bosse-72400",
+"n_docs": 1
+},
+"217202571": {
+"nom": "Rouillon",
+"dept": "72",
+"url": "https://collectivite.fr/rouillon-72700",
+"n_docs": 1
+},
+"217600642": {
+"nom": "Beaurepaire",
+"dept": "76",
+"url": "https://collectivite.fr/beaurepaire-76280",
+"n_docs": 1
+},
+"217601335": {
+"nom": "Le Bourg-Dun",
+"dept": "76",
+"url": "https://collectivite.fr/le-bourg-dun-76740",
+"n_docs": 4
 }
 }
