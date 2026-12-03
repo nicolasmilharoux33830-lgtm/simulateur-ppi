@@ -27793,5 +27793,12 @@
 "dept": "46",
 "site": "https://www.saint-felix.fr/",
 "decouvert": true
+},
+"212325005": {
+"nom": "Saint-Yrieix-les-Bois",
+"type": "Commune",
+"dept": "23",
+"site": "https://www.saint-yrieix-les-bois.fr/",
+"decouvert": true
 }
 }
