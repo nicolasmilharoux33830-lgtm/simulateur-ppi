@@ -27800,5 +27800,26 @@
 "dept": "23",
 "site": "https://www.saint-yrieix-les-bois.fr/",
 "decouvert": true
+},
+"210902334": {
+"nom": "Pradettes",
+"type": "Commune",
+"dept": "09",
+"site": "https://www.pradettes.fr/",
+"decouvert": true
+},
+"213200165": {
+"nom": "Auradé",
+"type": "Commune",
+"dept": "32",
+"site": "https://www.aurade.fr/",
+"decouvert": true
+},
+"216402198": {
+"nom": "Estialescq",
+"type": "Commune",
+"dept": "64",
+"site": "https://estialescq.fr/",
+"decouvert": true
 }
 }
