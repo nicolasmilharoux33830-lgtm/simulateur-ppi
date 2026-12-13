@@ -27821,5 +27821,117 @@
 "dept": "64",
 "site": "https://estialescq.fr/",
 "decouvert": true
+},
+"210900031": {
+"nom": "L'Aiguillon",
+"type": "Commune",
+"dept": "09",
+"site": "https://laiguillon.fr/",
+"decouvert": true
+},
+"211602735": {
+"nom": "Raix",
+"type": "Commune",
+"dept": "16",
+"site": "https://www.commune-raix.fr/",
+"decouvert": true
+},
+"211704580": {
+"nom": "Vanzac",
+"type": "Commune",
+"dept": "17",
+"site": "https://vanzac.fr/",
+"decouvert": true
+},
+"212400360": {
+"nom": "Berbiguières",
+"type": "Commune",
+"dept": "24",
+"site": "https://berbiguieres.fr/",
+"decouvert": true
+},
+"214700072": {
+"nom": "Allons",
+"type": "Commune",
+"dept": "47",
+"site": "https://allons47.fr/",
+"decouvert": true
+},
+"214700205": {
+"nom": "Baleyssagues",
+"type": "Commune",
+"dept": "47",
+"site": "https://www.baleyssagues.fr/",
+"decouvert": true
+},
+"214701229": {
+"nom": "Labretonie",
+"type": "Commune",
+"dept": "47",
+"site": "https://www.labretonie.fr/",
+"decouvert": true
+},
+"216400713": {
+"nom": "Athos-Aspis",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.athosaspis.fr/",
+"decouvert": true
+},
+"216400820": {
+"nom": "Auterrive",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.auterrive64.fr/",
+"decouvert": true
+},
+"216400887": {
+"nom": "Balansun",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.balansun.fr/",
+"decouvert": true
+},
+"216401703": {
+"nom": "Castagnède",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.castagnede64.fr/",
+"decouvert": true
+},
+"216402057": {
+"nom": "Escos",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.escos.fr/",
+"decouvert": true
+},
+"216402149": {
+"nom": "Espès-Undurein",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.espes-undurein.fr/",
+"decouvert": true
+},
+"216404145": {
+"nom": "Narp",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.narp64.fr/",
+"decouvert": true
+},
+"216405316": {
+"nom": "Tabaille-Usquain",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.tabaille-usquain.fr/",
+"decouvert": true
+},
+"216502385": {
+"nom": "Labassère",
+"type": "Commune",
+"dept": "65",
+"site": "https://www.labassere.fr/",
+"decouvert": true
 }
 }
