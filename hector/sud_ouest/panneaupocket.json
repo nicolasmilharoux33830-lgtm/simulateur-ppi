@@ -5003,6 +5003,12 @@
 "url": "https://app.panneaupocket.com/ville/235245269-betete-23270",
 "dept": "23"
 },
+"212303606": {
+"nom": "Bussière-Dunoise",
+"cp": "23320",
+"url": "https://app.panneaupocket.com/ville/506545801-bussiere-dunoise-23320",
+"dept": "23"
+},
 "212303705": {
 "nom": "Bussière-Nouvelle",
 "cp": "23700",
@@ -7773,6 +7779,12 @@
 "nom": "Labroquère",
 "cp": "31510",
 "url": "https://app.panneaupocket.com/ville/1319372653-labroquere-31510",
+"dept": "31"
+},
+"213102585": {
+"nom": "Lacaugne",
+"cp": "31390",
+"url": "https://app.panneaupocket.com/ville/1297180427-lacaugne-31390",
 "dept": "31"
 },
 "213102601": {
@@ -12365,6 +12377,12 @@
 "url": "https://app.panneaupocket.com/ville/608906753-puymirol-47270",
 "dept": "47"
 },
+"214702193": {
+"nom": "Rayet",
+"cp": "47210",
+"url": "https://app.panneaupocket.com/ville/682701249-rayet-47210",
+"dept": "47"
+},
 "214702250": {
 "nom": "Roquefort",
 "cp": "47310",
@@ -13211,6 +13229,12 @@
 "url": "https://app.panneaupocket.com/ville/227639706-ade-65100",
 "dept": "65"
 },
+"216504837": {
+"nom": "Adervielle-Pouchergues",
+"cp": "65240",
+"url": "https://app.panneaupocket.com/ville/2094079859-adervielle-pouchergues-65240",
+"dept": "65"
+},
 "216500041": {
 "nom": "Agos-Vidalos",
 "cp": "65400",
@@ -13979,6 +14003,12 @@
 "url": "https://app.panneaupocket.com/ville/1975035778-loudervielle-65240",
 "dept": "65"
 },
+"216502880": {
+"nom": "Lubret-Saint-Luc",
+"cp": "65220",
+"url": "https://app.panneaupocket.com/ville/1417782520-lubret-saint-luc-65220",
+"dept": "65"
+},
 "216502898": {
 "nom": "Luby-Betmont",
 "cp": "65220",
@@ -14603,6 +14633,12 @@
 "url": "https://app.panneaupocket.com/ville/1862914219-cherveux-79410",
 "dept": "79"
 },
+"217900877": {
+"nom": "Chey",
+"cp": "79120",
+"url": "https://app.panneaupocket.com/ville/1556199620-chey-79120",
+"dept": "79"
+},
 "217900901": {
 "nom": "Chizé",
 "cp": "79170",
@@ -14937,6 +14973,12 @@
 "nom": "Andouque",
 "cp": "81350",
 "url": "https://app.panneaupocket.com/ville/2024580280-andouque-81350",
+"dept": "81"
+},
+"218100162": {
+"nom": "Arfons",
+"cp": "81110",
+"url": "https://app.panneaupocket.com/ville/732003810-arfons-81110",
 "dept": "81"
 },
 "218100170": {
@@ -15543,6 +15585,12 @@
 "nom": "Campsas",
 "cp": "82370",
 "url": "https://app.panneaupocket.com/ville/590511121-campsas-82370",
+"dept": "82"
+},
+"218200285": {
+"nom": "Canals",
+"cp": "82170",
+"url": "https://app.panneaupocket.com/ville/759267420-canals-82170",
 "dept": "82"
 },
 "218200301": {
@@ -16305,6 +16353,12 @@
 "nom": "Bussière-Galant",
 "cp": "87230",
 "url": "https://app.panneaupocket.com/ville/769452096-bussiere-galant-87230",
+"dept": "87"
+},
+"200040814": {
+"nom": "CC Briance Sud Haute-Vienne",
+"cp": "87260",
+"url": "https://app.panneaupocket.com/ville/1252068530-cc-briance-sud-haute-vienne-87260",
 "dept": "87"
 },
 "248700189": {

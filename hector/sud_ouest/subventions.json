@@ -1,5 +1,5 @@
 {
-"genere": "2026-11-29",
+"genere": "2026-12-13",
 "lignes_lues": 16149,
 "collectivites": {
 "216503888": [
@@ -3540,15 +3540,6 @@
 "demarche": "Ingénierie"
 }
 ],
-"200077097": [
-{
-"dispositif": "Fonds vert",
-"annee": 2025,
-"montant": 30785,
-"projet": "Les démarches légales et réglementaires ont été engagées auprès du propriétaire du navire le sommant de procéder à la mise en œuvre des actions permettant de sa",
-"demarche": "Mer et Littoral"
-}
-],
 "214703159": [
 {
 "dispositif": "Fonds vert",
@@ -4895,6 +4886,29 @@
 "montant": 29004,
 "projet": "Renaturation de la cour d'école",
 "demarche": "Renaturation"
+}
+],
+"200074102": [
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 17344,
+"projet": "Mission de maitrise d'oeuvre relative aux travaux permettant de garantir le niveau de protection du Système d'endiguement de Lombez",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2025,
+"montant": 12260,
+"projet": "Acquisition de matériel en vue de la réalisation de diagnostics de vulnérabilité des habitations",
+"demarche": "Inondations"
+},
+{
+"dispositif": "Fonds vert",
+"annee": 2024,
+"montant": 28728,
+"projet": "Mise en place d'un dispositif de surveillance et d'anticipation des crues sur le bassin de la Save (partie Haute-Garonne)",
+"demarche": "Renforcement des aides apportées par les PAPI et appui financier aux collectivités, gestionnaires de digues, dans le cadre de la compétence GEMAPI"
 }
 ],
 "213305279": [
@@ -7218,15 +7232,6 @@
 "demarche": "Prévention des risques d’incendies de forêt et de végétation"
 }
 ],
-"200077089": [
-{
-"dispositif": "Fonds vert",
-"annee": 2024,
-"montant": 1624,
-"projet": "Vérification de la structure du bâti du moulin et des ouvrages, avant la révision des ouvrages. ",
-"demarche": "Ingénierie"
-}
-],
 "251710315": [
 {
 "dispositif": "Fonds vert",
@@ -7328,15 +7333,6 @@
 "annee": 2024,
 "montant": 161265,
 "projet": "Rénovation de la salle des fêtes",
-"demarche": "Rénovation énergétique des bâtiments publics locaux"
-}
-],
-"251710216": [
-{
-"dispositif": "Fonds vert",
-"annee": 2024,
-"montant": 167361,
-"projet": "Aménagement d’une salle multifonction dans l’ancien bâtiment de la Manutention dans l’Ile d’Aix (43 rue Marengo – 17123 Ile d’Aix)",
 "demarche": "Rénovation énergétique des bâtiments publics locaux"
 }
 ],
