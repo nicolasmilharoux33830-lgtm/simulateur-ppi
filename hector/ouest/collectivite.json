@@ -10,5 +10,23 @@
 "dept": "18",
 "url": "https://collectivite.fr/precy-18140",
 "n_docs": 1
+},
+"215000217": {
+"nom": "Audouville-la-Hubert",
+"dept": "50",
+"url": "https://collectivite.fr/audouville-la-hubert-50480",
+"n_docs": 1
+},
+"215002288": {
+"nom": "Hambye",
+"dept": "50",
+"url": "https://collectivite.fr/hambye-50450",
+"n_docs": 3
+},
+"215004458": {
+"nom": "Saint-André-de-Bohon",
+"dept": "50",
+"url": "https://collectivite.fr/saint-andre-de-bohon-50500",
+"n_docs": 1
 }
 }
