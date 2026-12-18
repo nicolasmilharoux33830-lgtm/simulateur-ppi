@@ -27954,5 +27954,26 @@
 "dept": "81",
 "site": "https://nages81.fr/",
 "decouvert": true
+},
+"216400523": {
+"nom": "Arricau-Bordes",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.arricau-bordes.fr/",
+"decouvert": true
+},
+"216402511": {
+"nom": "Guinarthe-Parenties",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.guinarthe-parenties.fr/",
+"decouvert": true
+},
+"216404038": {
+"nom": "Montfort",
+"type": "Commune",
+"dept": "64",
+"site": "https://www.montfort64.fr/",
+"decouvert": true
 }
 }
