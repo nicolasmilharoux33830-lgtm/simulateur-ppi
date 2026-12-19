@@ -214,5 +214,23 @@
 "dept": "49",
 "url": "https://collectivite.fr/cornille-les-caves-49140",
 "n_docs": 1
+},
+"217605575": {
+"nom": "Saint-Arnoult",
+"dept": "76",
+"url": "https://collectivite.fr/saint-arnoult-76490",
+"n_docs": 1
+},
+"200063956": {
+"nom": "Auchay-sur-Vendée",
+"dept": "85",
+"url": "https://collectivite.fr/auchay-sur-vendee-85200",
+"n_docs": 1
+},
+"218500668": {
+"nom": "Chavagnes-les-Redoux",
+"dept": "85",
+"url": "https://collectivite.fr/chavagnes-les-redoux-85390",
+"n_docs": 1
 }
 }
